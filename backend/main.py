@@ -93,7 +93,7 @@ def _load_or_404(user, run_id: str) -> dict:
 @app.get("/api/health")
 def health():
     return {"status": "ok", "env": "production" if IS_PROD else "development",
-            "ambiguity_resolver": "llm" if os.getenv("ANTHROPIC_API_KEY") else "heuristic"}
+            "ambiguity_resolver": "llm" if os.getenv("GEMINI_API_KEY") else "heuristic"}
 
 
 @app.post("/api/reconcile")
@@ -190,9 +190,9 @@ it, and say what the owner should do next. No preamble."""
 @app.post("/api/runs/{run_id}/ask")
 def ask(user: CurrentUser, run_id: str, q: Question):
     run = _load_or_404(user, run_id)
-    api_key = os.getenv("ANTHROPIC_API_KEY")
+    api_key = os.getenv("GEMINI_API_KEY")
     if not api_key:
-        raise HTTPException(503, "Questions need an Anthropic API key. Set ANTHROPIC_API_KEY "
+        raise HTTPException(503, "Questions need a Gemini API key. Set GEMINI_API_KEY "
                                  "and restart the server. The reconciliation itself runs "
                                  "without one.")
 
@@ -209,19 +209,18 @@ def ask(user: CurrentUser, run_id: str, q: Question):
 
     import requests
 
+    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
     try:
         resp = requests.post(
-            "https://api.anthropic.com/v1/messages",
-            headers={"x-api-key": api_key, "anthropic-version": "2023-06-01",
-                     "content-type": "application/json"},
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            params={"key": api_key},
+            headers={"content-type": "application/json"},
             json={
-                "model": os.getenv("ANTHROPIC_MODEL", "claude-sonnet-4-6"),
-                "max_tokens": 700,
-                "temperature": 0,
-                "system": QA_SYSTEM,
-                "messages": [{"role": "user",
-                              "content": f"RUN DATA\n{json.dumps(digest, default=str)}\n\n"
-                                         f"QUESTION\n{q.question}"}],
+                "system_instruction": {"parts": [{"text": QA_SYSTEM}]},
+                "contents": [{"role": "user",
+                              "parts": [{"text": f"RUN DATA\n{json.dumps(digest, default=str)}\n\n"
+                                                  f"QUESTION\n{q.question}"}]}],
+                "generationConfig": {"temperature": 0, "maxOutputTokens": 700},
             },
             timeout=45,
         )
@@ -229,8 +228,8 @@ def ask(user: CurrentUser, run_id: str, q: Question):
     except Exception as e:  # noqa: BLE001
         raise HTTPException(502, f"The model could not be reached: {e}") from e
 
-    answer = "".join(b.get("text", "") for b in resp.json().get("content", [])
-                     if b.get("type") == "text")
+    parts = resp.json()["candidates"][0]["content"]["parts"]
+    answer = "".join(p.get("text", "") for p in parts)
     return {"run_id": run_id, "question": q.question, "answer": answer.strip()}
 
 

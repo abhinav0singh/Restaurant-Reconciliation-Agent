@@ -28,8 +28,8 @@ from .calibration import BatchModel
 from .deterministic import GST_ON_FEE, FEE_BANDS, implied_fee_rate, lag_days
 
 CONFIDENCE_FLOOR = 0.70
-MODEL = os.getenv("ANTHROPIC_MODEL", "claude-sonnet-4-6")
-API_URL = "https://api.anthropic.com/v1/messages"
+MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+API_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 
 SYSTEM = """You reconcile restaurant payments. You are given one order and \
 several candidate settlements that a rule engine could not separate.
@@ -89,22 +89,22 @@ def _call_api(order, candidates, api_key, model=None):
 
     r = requests.post(
         API_URL,
-        headers={
-            "x-api-key": api_key,
-            "anthropic-version": "2023-06-01",
-            "content-type": "application/json",
-        },
+        params={"key": api_key},
+        headers={"content-type": "application/json"},
         json={
-            "model": MODEL,
-            "max_tokens": 300,
-            "temperature": 0,
-            "system": SYSTEM,
-            "messages": [{"role": "user", "content": _context(order, candidates, model)}],
+            "system_instruction": {"parts": [{"text": SYSTEM}]},
+            "contents": [{"role": "user", "parts": [{"text": _context(order, candidates, model)}]}],
+            "generationConfig": {
+                "temperature": 0,
+                "maxOutputTokens": 300,
+                "responseMimeType": "application/json",
+            },
         },
         timeout=30,
     )
     r.raise_for_status()
-    text = "".join(b.get("text", "") for b in r.json().get("content", []) if b.get("type") == "text")
+    parts = r.json()["candidates"][0]["content"]["parts"]
+    text = "".join(p.get("text", "") for p in parts)
     text = text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
     return json.loads(text)
 
@@ -173,7 +173,7 @@ def _heuristic(order, candidates, model: BatchModel | None = None):
 def resolve_ambiguous(cases: list[dict], claimed: set[str], audit,
                       model: BatchModel | None = None):
     """Resolve each ambiguous case, or route it to human review."""
-    api_key = os.getenv("ANTHROPIC_API_KEY")
+    api_key = os.getenv("GEMINI_API_KEY")
     matches, unresolved = [], []
     llm_calls = 0
 

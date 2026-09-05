@@ -199,8 +199,8 @@ deterministic resolver using the same calibration, which is also the baseline
 the model is measured against.
 
 ```bash
-export ANTHROPIC_API_KEY=sk-ant-...
-export ANTHROPIC_MODEL=claude-sonnet-4-6   # optional
+export GEMINI_API_KEY=AI...
+export GEMINI_MODEL=gemini-2.5-flash   # optional
 ```
 
 With a key set, Tier 4 uses the model for ambiguity and the **Ask about

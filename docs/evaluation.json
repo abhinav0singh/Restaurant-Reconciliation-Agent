@@ -1,0 +1,180 @@
+{
+  "batch": "data/holdout",
+  "metrics": {
+    "records_processed": 1089,
+    "orders": 640,
+    "settlements": 449,
+    "rows_rejected": 0,
+    "eligible_orders": 433,
+    "matched_orders": 423,
+    "match_rate": 0.9769,
+    "unmatched_orders": 10,
+    "not_expected_to_settle": 201,
+    "cash_expected": 235525.14,
+    "digital_expected": 545953.31,
+    "settled_received": 504689.63,
+    "amount_at_risk": 44091.0,
+    "amount_delayed": 11346.97,
+    "exception_count": 60,
+    "exceptions_by_category": {
+      "DELAYED_SETTLEMENT": 9,
+      "DUPLICATE_SETTLEMENT": 4,
+      "VOIDED_BUT_SETTLED": 6,
+      "AMBIGUOUS_UNRESOLVED": 4,
+      "ORPHAN_SETTLEMENT": 12,
+      "PARTIAL_PAYMENT": 7,
+      "FAILED_BUT_MARKED_PAID": 6,
+      "FEE_VARIANCE": 8,
+      "AMOUNT_MISMATCH": 4
+    },
+    "value_by_category": {
+      "DELAYED_SETTLEMENT": 11346.97,
+      "DUPLICATE_SETTLEMENT": 5316.73,
+      "VOIDED_BUT_SETTLED": 7729.18,
+      "AMBIGUOUS_UNRESOLVED": 6358.98,
+      "ORPHAN_SETTLEMENT": 12186.69,
+      "PARTIAL_PAYMENT": 5322.22,
+      "FAILED_BUT_MARKED_PAID": 5586.0,
+      "FEE_VARIANCE": 928.04,
+      "AMOUNT_MISMATCH": 663.16
+    },
+    "tier_counts": {
+      "tier_1": 220,
+      "tier_2": 107,
+      "tier_3": 66,
+      "tier_4": 24
+    },
+    "ambiguity": {
+      "llm_calls": 0,
+      "mode": "heuristic",
+      "cases": 28,
+      "calibration": {
+        "fitted_lags": [
+          1,
+          2
+        ],
+        "residual_std_minutes": {
+          "1": 4.29,
+          "2": 3.67
+        }
+      }
+    },
+    "elapsed_seconds": 0.016,
+    "records_per_second": 66214.7
+  },
+  "per_category": [
+    {
+      "category": "AMOUNT_MISMATCH",
+      "tp": 8,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.667,
+      "f1": 0.8,
+      "support": 12
+    },
+    {
+      "category": "DELAYED_SETTLEMENT",
+      "tp": 17,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.944,
+      "recall": 0.944,
+      "f1": 0.944,
+      "support": 18
+    },
+    {
+      "category": "DUPLICATE_SETTLEMENT",
+      "tp": 8,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.667,
+      "f1": 0.8,
+      "support": 12
+    },
+    {
+      "category": "FAILED_BUT_MARKED_PAID",
+      "tp": 4,
+      "fp": 2,
+      "fn": 4,
+      "precision": 0.667,
+      "recall": 0.5,
+      "f1": 0.571,
+      "support": 8
+    },
+    {
+      "category": "FEE_VARIANCE",
+      "tp": 12,
+      "fp": 4,
+      "fn": 0,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.857,
+      "support": 12
+    },
+    {
+      "category": "ORPHAN_SETTLEMENT",
+      "tp": 10,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.833,
+      "recall": 0.833,
+      "f1": 0.833,
+      "support": 12
+    },
+    {
+      "category": "PARTIAL_PAYMENT",
+      "tp": 10,
+      "fp": 4,
+      "fn": 2,
+      "precision": 0.714,
+      "recall": 0.833,
+      "f1": 0.769,
+      "support": 12
+    },
+    {
+      "category": "VOIDED_BUT_SETTLED",
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 12
+    }
+  ],
+  "totals": {
+    "micro_precision": 0.862,
+    "micro_recall": 0.827,
+    "micro_f1": 0.844,
+    "macro_precision": 0.863,
+    "macro_recall": 0.805,
+    "true_anomalies": 98,
+    "flagged": 94,
+    "review_queue_size": 4
+  },
+  "false_positive_cost": 15235.61,
+  "false_positive_count": 13,
+  "ambiguity": {
+    "resolved": 12,
+    "correct": 10,
+    "accuracy": 0.833,
+    "abstained": 4,
+    "abstention_rate": 0.25
+  },
+  "confusion": {
+    "AMOUNT_MISMATCH -> FEE_VARIANCE": 2,
+    "AMOUNT_MISMATCH -> MATCHED": 2,
+    "DELAYED_SETTLEMENT -> MATCHED": 1,
+    "DUPLICATE_SETTLEMENT -> MATCHED": 3,
+    "DUPLICATE_SETTLEMENT -> ORPHAN_SETTLEMENT": 1,
+    "FAILED_BUT_MARKED_PAID -> MATCHED": 2,
+    "FAILED_BUT_MARKED_PAID -> PARTIAL_PAYMENT": 2,
+    "MATCHED -> DELAYED_SETTLEMENT": 1,
+    "MATCHED -> FAILED_BUT_MARKED_PAID": 2,
+    "MATCHED -> ORPHAN_SETTLEMENT": 1,
+    "ORPHAN_SETTLEMENT -> PARTIAL_PAYMENT": 2,
+    "PARTIAL_PAYMENT -> FEE_VARIANCE": 2
+  }
+}

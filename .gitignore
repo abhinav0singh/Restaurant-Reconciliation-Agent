@@ -1,0 +1,22 @@
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# node
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# os
+.DS_Store
+Thumbs.db
+
+# generated batches are reproducible from a seed; keep the dev one, ignore scratch
+backend/data/scratch/
+
+backend/data/app.db
+backend/data/app.db-*

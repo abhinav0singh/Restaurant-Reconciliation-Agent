@@ -1,0 +1,641 @@
+order_id,timestamp,order_type,items,gross_amount,discount,net_amount,payment_mode,txn_ref,marked_paid,status
+ORD-20260822-0226,2026-08-22T11:03:59,dine_in,Masala Chai x2|Masala Papad x1|Fresh Lime Soda x1,250.0,0.0,262.5,card,TXNBD633D34AA0F,True,completed
+ORD-20260822-0455,2026-08-22T11:07:48,takeaway,Masala Papad x3|Butter Naan x2|Masala Papad x2|Paneer Tikka x3,1540.0,0.0,1617.0,upi,,True,completed
+ORD-20260822-0322,2026-08-22T11:08:14,dine_in,Paneer Tikka x1|Chicken Biryani x2|Paneer Tikka x1|Masala Papad x3|Chilli Paneer x1,1930.0,0.0,2026.5,upi,TXN3D4DA5C49769,True,completed
+ORD-20260822-0370,2026-08-22T11:08:42,takeaway,Veg Biryani x2|Veg Biryani x1|Mixed Raita x3,1200.0,0.0,1260.0,upi,TXN161AE91E7DE3,True,completed
+ORD-20260822-0040,2026-08-22T11:09:21,delivery,Fresh Lime Soda x2|Tandoori Roti x3|Chicken Tikka x1|Gulab Jamun x2|Chicken Biryani x3,1965.0,0.0,2063.25,aggregator,TXNA11EB7E11187,True,completed
+ORD-20260822-0624,2026-08-22T11:09:36,takeaway,Fresh Lime Soda x2|Mixed Raita x3|Jeera Rice x1|Gulab Jamun x2,940.0,0.0,987.0,upi,,True,completed
+ORD-20260822-0457,2026-08-22T11:10:33,dine_in,Dal Makhani x2|Jeera Rice x3,1060.0,0.0,1113.0,upi,,True,completed
+ORD-20260822-0480,2026-08-22T11:11:38,dine_in,Masala Chai x3|Chicken Tikka x2,880.0,140.97,775.98,upi,TXN54084363E4AA,True,completed
+ORD-20260822-0550,2026-08-22T11:12:59,delivery,Cold Coffee x1,150.0,0.0,157.5,card,TXN800D0E5494B2,True,completed
+ORD-20260822-0588,2026-08-22T11:13:11,dine_in,Gulab Jamun x1,110.0,8.36,106.72,upi,,True,completed
+ORD-20260822-0345,2026-08-22T11:14:26,delivery,Tandoori Roti x1|Veg Biryani x2|Jeera Rice x2|Masala Chai x2,1035.0,0.0,1086.75,cash,,True,completed
+ORD-20260822-0577,2026-08-22T11:21:53,delivery,Butter Naan x1|Masala Papad x2,220.0,26.14,203.55,upi,,True,completed
+ORD-20260822-0409,2026-08-22T11:22:07,dine_in,Masala Chai x1|Veg Biryani x3|Tandoori Roti x3|Chicken Biryani x1,1345.0,0.0,1412.25,cash,,True,completed
+ORD-20260822-0372,2026-08-22T11:22:10,delivery,Veg Biryani x3|Cold Coffee x3|Hakka Noodles x3,1950.0,0.0,2047.5,card,,True,completed
+ORD-20260822-0310,2026-08-22T11:22:17,takeaway,Mixed Raita x1|Hakka Noodles x2,560.0,101.56,481.36,card,TXN256B78E9C7C5,True,completed
+ORD-20260822-0465,2026-08-22T11:25:50,dine_in,Butter Naan x2|Butter Naan x2,240.0,0.0,252.0,cash,,True,completed
+ORD-20260822-0053,2026-08-22T11:28:21,delivery,Veg Manchurian x3|Butter Naan x2|Masala Papad x1,920.0,0.0,966.0,card,TXNE9EFC8A5E21B,True,completed
+ORD-20260822-0147,2026-08-22T11:28:45,dine_in,Tandoori Roti x2|Jeera Rice x2|Veg Biryani x1|Paneer Butter Masala x3|Gulab Jamun x2,1890.0,224.16,1749.13,card,TXN8D8CAD6DACDB,True,completed
+ORD-20260822-0122,2026-08-22T11:29:41,takeaway,Veg Biryani x1|Paneer Tikka x1,620.0,0.0,651.0,cash,,True,completed
+ORD-20260822-0321,2026-08-22T11:30:16,dine_in,Masala Chai x3|Chicken Biryani x3|Dal Makhani x1|Chicken Tikka x3|Cold Coffee x2,2900.0,0.0,3045.0,upi,,True,completed
+ORD-20260822-0586,2026-08-22T11:31:55,dine_in,Masala Papad x3|Jeera Rice x1|Tandoori Roti x3,525.0,0.0,551.25,cash,,True,completed
+ORD-20260822-0163,2026-08-22T11:33:25,delivery,Cold Coffee x1,150.0,0.0,157.5,aggregator,TXNAFC337F1F6F1,True,completed
+ORD-20260822-0041,2026-08-22T11:35:58,dine_in,Paneer Tikka x3|Masala Chai x3,1140.0,0.0,1197.0,upi,,True,completed
+ORD-20260822-0154,2026-08-22T11:36:38,dine_in,Chicken Biryani x1|Chicken Biryani x1|Veg Biryani x2|Hakka Noodles x1,1500.0,0.0,1575.0,card,,True,completed
+ORD-20260822-0462,2026-08-22T11:37:14,dine_in,Veg Manchurian x3,720.0,0.0,756.0,card,TXN2E1BDBE544AB,True,completed
+ORD-20260822-0591,2026-08-22T11:39:56,dine_in,Masala Chai x1|Jeera Rice x1|Dal Makhani x1|Hakka Noodles x1,700.0,96.41,633.77,card,TXN4574B66C77AA,True,completed
+ORD-20260822-0013,2026-08-22T11:41:35,dine_in,Cold Coffee x1|Veg Manchurian x2,630.0,0.0,661.5,cash,,False,voided
+ORD-20260822-0095,2026-08-22T11:44:15,delivery,Chicken Tikka x2|Paneer Butter Masala x3|Paneer Butter Masala x2|Chilli Paneer x2,2940.0,0.0,3087.0,aggregator,TXN62EA0F55EDE1,True,voided
+ORD-20260822-0400,2026-08-22T11:44:46,takeaway,Veg Manchurian x3|Masala Chai x1,760.0,0.0,203.55,upi,,True,completed
+ORD-20260822-0019,2026-08-22T11:48:38,dine_in,Gulab Jamun x2,220.0,0.0,231.0,card,TXNDA77D7F1ACB7,True,completed
+ORD-20260822-0435,2026-08-22T11:49:44,delivery,Paneer Butter Masala x3|Masala Papad x3|Masala Papad x3|Paneer Butter Masala x3,2400.0,0.0,1281.0,aggregator,,True,completed
+ORD-20260822-0433,2026-08-22T11:51:51,dine_in,Fresh Lime Soda x3|Masala Papad x2|Paneer Butter Masala x2,1070.0,0.0,1123.5,upi,,True,completed
+ORD-20260822-0174,2026-08-22T11:53:43,delivery,Gulab Jamun x3,330.0,0.0,1165.5,aggregator,,True,completed
+ORD-20260822-0567,2026-08-22T11:55:49,dine_in,Tandoori Roti x2|Cold Coffee x2,370.0,0.0,388.5,wallet,TXNBCE14E038488,True,completed
+ORD-20260822-0308,2026-08-22T11:56:13,dine_in,Jeera Rice x2|Paneer Butter Masala x3|Cold Coffee x2|Masala Chai x1,1660.0,0.0,1743.0,card,,True,completed
+ORD-20260822-0406,2026-08-22T11:56:42,dine_in,Butter Naan x3|Chicken Tikka x3|Masala Papad x1|Hakka Noodles x3,2060.0,0.0,2163.0,upi,,True,completed
+ORD-20260822-0121,2026-08-22T12:02:02,takeaway,Chilli Paneer x2|Paneer Butter Masala x3|Veg Biryani x2|Jeera Rice x3,2640.0,381.3,2371.64,cash,,True,completed
+ORD-20260822-0402,2026-08-22T12:05:29,dine_in,Chilli Paneer x2|Chicken Biryani x3|Paneer Tikka x2|Chicken Tikka x3|Veg Manchurian x2,3960.0,0.0,4158.0,cash,,True,completed
+ORD-20260822-0473,2026-08-22T12:07:55,dine_in,Paneer Tikka x1|Paneer Tikka x1|Gulab Jamun x1|Cold Coffee x2|Hakka Noodles x1,1310.0,158.59,1208.98,upi,,True,completed
+ORD-20260822-0167,2026-08-22T12:08:04,delivery,Tandoori Roti x1|Hakka Noodles x2|Masala Chai x2|Tandoori Roti x2|Gulab Jamun x2,845.0,0.0,887.25,aggregator,TXN3297427A279A,True,completed
+ORD-20260822-0203,2026-08-22T12:08:27,delivery,Veg Manchurian x2|Paneer Butter Masala x3|Paneer Butter Masala x2|Gulab Jamun x3,2410.0,0.0,2530.5,cash,,True,completed
+ORD-20260822-0506,2026-08-22T12:11:09,takeaway,Veg Manchurian x1,240.0,0.0,252.0,cash,,True,completed
+ORD-20260822-0512,2026-08-22T12:11:30,dine_in,Masala Chai x2|Cold Coffee x3,530.0,0.0,556.5,upi,,True,completed
+ORD-20260822-0178,2026-08-22T12:12:04,dine_in,Masala Papad x1|Chicken Biryani x2|Veg Manchurian x3|Chilli Paneer x1,1810.0,257.67,1629.95,upi,,True,completed
+ORD-20260822-0007,2026-08-22T12:12:28,delivery,Veg Biryani x2|Gulab Jamun x3|Dal Makhani x2|Jeera Rice x3|Veg Biryani x1,2230.0,0.0,2341.5,card,TXNA4CC68AAAD46,True,completed
+ORD-20260822-0510,2026-08-22T12:14:07,dine_in,Mixed Raita x3|Gulab Jamun x2|Gulab Jamun x1|Mixed Raita x2,930.0,81.09,891.36,cash,,True,completed
+ORD-20260822-0066,2026-08-22T12:15:40,dine_in,Mixed Raita x1|Paneer Tikka x2|Chilli Paneer x2,1380.0,0.0,1449.0,cash,,True,completed
+ORD-20260822-0141,2026-08-22T12:16:55,takeaway,Masala Chai x1|Hakka Noodles x3|Veg Manchurian x3,1420.0,0.0,1491.0,upi,,True,completed
+ORD-20260822-0530,2026-08-22T12:17:12,delivery,Dal Makhani x3|Hakka Noodles x1|Tandoori Roti x1|Fresh Lime Soda x3,1305.0,98.94,1266.36,cash,,True,completed
+ORD-20260822-0065,2026-08-22T12:18:46,delivery,Dal Makhani x2|Paneer Tikka x3|Paneer Tikka x1,1880.0,0.0,1974.0,cash,,True,completed
+ORD-20260822-0509,2026-08-22T12:19:01,dine_in,Gulab Jamun x1|Paneer Butter Masala x2|Masala Papad x1,830.0,0.0,871.5,cash,,True,completed
+ORD-20260822-0546,2026-08-22T12:20:13,dine_in,Chilli Paneer x2|Butter Naan x1|Tandoori Roti x3|Gulab Jamun x2,965.0,0.0,1013.25,upi,,True,completed
+ORD-20260822-0459,2026-08-22T12:23:13,delivery,Veg Manchurian x2|Paneer Tikka x1|Chicken Biryani x1|Butter Naan x1|Veg Manchurian x2,1720.0,0.0,1806.0,upi,,True,completed
+ORD-20260822-0483,2026-08-22T12:24:00,dine_in,Jeera Rice x2,360.0,0.0,1208.98,upi,,True,completed
+ORD-20260822-0060,2026-08-22T12:26:45,dine_in,Hakka Noodles x1,220.0,0.0,231.0,upi,,True,completed
+ORD-20260822-0596,2026-08-22T12:29:51,takeaway,Fresh Lime Soda x1|Paneer Butter Masala x1,410.0,0.0,430.5,upi,,True,completed
+ORD-20260822-0393,2026-08-22T12:30:06,delivery,Tandoori Roti x1|Butter Naan x2|Paneer Butter Masala x3,1115.0,0.0,1170.75,cash,,True,completed
+ORD-20260822-0303,2026-08-22T12:30:34,dine_in,Chilli Paneer x2|Chicken Biryani x1|Cold Coffee x3|Dal Makhani x3,2170.0,0.0,2278.5,cash,,True,completed
+ORD-20260822-0153,2026-08-22T12:30:36,delivery,Tandoori Roti x1|Masala Chai x2|Paneer Butter Masala x1|Jeera Rice x2|Masala Chai x3,915.0,0.0,960.75,aggregator,TXN20AB964335D2,True,completed
+ORD-20260822-0263,2026-08-22T12:31:32,takeaway,Paneer Tikka x1|Chicken Biryani x2|Paneer Tikka x3,2080.0,0.0,2184.0,upi,,True,completed
+ORD-20260822-0326,2026-08-22T12:32:18,takeaway,Paneer Tikka x3|Veg Biryani x3,1860.0,0.0,1953.0,cash,,True,completed
+ORD-20260822-0136,2026-08-22T12:32:23,dine_in,Tandoori Roti x1|Veg Manchurian x1|Paneer Butter Masala x2,915.0,0.0,960.75,card,TXN3A566549DDAB,True,completed
+ORD-20260822-0581,2026-08-22T12:32:58,dine_in,Veg Biryani x3,840.0,0.0,882.0,cash,,True,completed
+ORD-20260822-0128,2026-08-22T12:35:16,dine_in,Butter Naan x3|Veg Manchurian x1|Tandoori Roti x1,455.0,0.0,477.75,cash,,True,completed
+ORD-20260822-0279,2026-08-22T12:35:41,dine_in,Chicken Biryani x3|Veg Biryani x3|Cold Coffee x2,2220.0,206.36,2114.32,cash,,True,completed
+ORD-20260822-0102,2026-08-22T12:37:43,dine_in,Mixed Raita x3|Veg Biryani x1,640.0,0.0,672.0,upi,TXN318528DEB772,True,completed
+ORD-20260822-0442,2026-08-22T12:39:03,dine_in,Veg Manchurian x3|Chicken Tikka x1|Paneer Tikka x1,1440.0,0.0,1512.0,cash,,True,completed
+ORD-20260822-0299,2026-08-22T12:41:00,takeaway,Jeera Rice x2|Paneer Butter Masala x3,1320.0,0.0,1386.0,card,TXNDC2B69FC9DC9,True,completed
+ORD-20260822-0319,2026-08-22T12:41:14,delivery,Jeera Rice x1|Chicken Biryani x3|Chicken Tikka x2|Fresh Lime Soda x2,2200.0,0.0,556.5,upi,,True,completed
+ORD-20260822-0381,2026-08-22T12:42:06,dine_in,Gulab Jamun x2|Masala Chai x3,340.0,53.65,300.67,cash,,True,completed
+ORD-20260822-0105,2026-08-22T12:43:30,dine_in,Gulab Jamun x2|Gulab Jamun x3|Dal Makhani x2,1070.0,0.0,1123.5,cash,,True,completed
+ORD-20260822-0296,2026-08-22T12:43:31,delivery,Paneer Butter Masala x2|Masala Papad x3|Jeera Rice x3|Jeera Rice x1|Masala Chai x1,1640.0,289.1,1418.45,aggregator,TXN855CEF242535,True,completed
+ORD-20260822-0495,2026-08-22T12:44:29,delivery,Cold Coffee x3|Masala Papad x3,690.0,0.0,724.5,aggregator,TXNDBA58DE22E2D,True,completed
+ORD-20260822-0152,2026-08-22T12:45:44,delivery,Paneer Butter Masala x1|Chicken Biryani x1|Chicken Tikka x3|Veg Biryani x2,2380.0,286.12,2198.57,cash,,True,completed
+ORD-20260822-0208,2026-08-22T12:46:22,dine_in,Veg Manchurian x1|Chicken Tikka x1|Butter Naan x2|Masala Chai x3|Tandoori Roti x3,965.0,116.99,890.41,upi,,True,completed
+ORD-20260822-0232,2026-08-22T12:46:37,delivery,Chicken Tikka x1|Masala Papad x1|Jeera Rice x2|Chilli Paneer x3,1690.0,0.0,1774.5,aggregator,TXN1AF2FC7E78B4,True,completed
+ORD-20260822-0015,2026-08-22T12:50:10,dine_in,Paneer Tikka x1|Paneer Tikka x1|Butter Naan x1,740.0,0.0,777.0,cash,,True,completed
+ORD-20260822-0116,2026-08-22T12:50:45,delivery,Paneer Butter Masala x3|Fresh Lime Soda x3|Butter Naan x1|Hakka Noodles x1|Tandoori Roti x2,1580.0,0.0,1659.0,aggregator,TXN10B2180321D1,True,completed
+ORD-20260822-0317,2026-08-22T12:51:17,takeaway,Jeera Rice x2|Dal Makhani x2|Chicken Biryani x1|Masala Papad x3,1480.0,219.42,1323.61,upi,,True,completed
+ORD-20260822-0515,2026-08-22T12:51:55,delivery,Hakka Noodles x3,660.0,0.0,693.0,aggregator,TXNFB287966B09C,True,completed
+ORD-20260822-0623,2026-08-22T12:53:16,dine_in,Jeera Rice x2,360.0,0.0,378.0,cash,,True,completed
+ORD-20260822-0582,2026-08-22T12:53:20,delivery,Tandoori Roti x1|Butter Naan x2|Paneer Tikka x1|Tandoori Roti x3|Jeera Rice x1,780.0,0.0,819.0,aggregator,TXN7DE3FDC2F482,True,completed
+ORD-20260822-0054,2026-08-22T12:55:33,takeaway,Paneer Tikka x2,680.0,0.0,714.0,cash,,True,completed
+ORD-20260822-0063,2026-08-22T12:55:50,delivery,Chicken Tikka x2,760.0,117.18,674.96,card,TXNEEAAEC1DAF2D,True,completed
+ORD-20260822-0042,2026-08-22T12:55:54,delivery,Paneer Butter Masala x2|Chilli Paneer x2,1220.0,0.0,1281.0,aggregator,,True,completed
+ORD-20260822-0245,2026-08-22T12:56:23,delivery,Veg Manchurian x1|Cold Coffee x3|Masala Chai x2|Masala Papad x3|Masala Papad x3,1250.0,0.0,1312.5,upi,TXN1DE110673C72,True,completed
+ORD-20260822-0355,2026-08-22T12:57:39,dine_in,Masala Chai x3|Masala Chai x2,200.0,0.0,210.0,cash,,True,completed
+ORD-20260822-0218,2026-08-22T12:59:38,dine_in,Chicken Biryani x3|Paneer Butter Masala x2|Jeera Rice x2,2080.0,0.0,2184.0,upi,,True,completed
+ORD-20260822-0081,2026-08-22T13:02:16,dine_in,Paneer Butter Masala x2,640.0,0.0,672.0,cash,,True,completed
+ORD-20260822-0318,2026-08-22T13:02:33,takeaway,Masala Chai x1|Chicken Biryani x1,400.0,0.0,420.0,cash,,True,completed
+ORD-20260822-0204,2026-08-22T13:03:02,delivery,Hakka Noodles x1|Veg Manchurian x3|Masala Chai x1|Gulab Jamun x1,1090.0,0.0,1144.5,aggregator,TXN2B7BF3C02152,True,completed
+ORD-20260822-0145,2026-08-22T13:03:42,dine_in,Gulab Jamun x3|Gulab Jamun x3|Mixed Raita x3|Dal Makhani x1|Fresh Lime Soda x1,1370.0,0.0,1438.5,upi,,True,completed
+ORD-20260822-0215,2026-08-22T13:05:15,delivery,Tandoori Roti x1|Mixed Raita x3|Gulab Jamun x2|Jeera Rice x3|Fresh Lime Soda x1,1245.0,0.0,1307.25,wallet,TXNB2B497F72514,True,completed
+ORD-20260822-0067,2026-08-22T13:06:06,dine_in,Fresh Lime Soda x1|Gulab Jamun x3|Paneer Butter Masala x2|Dal Makhani x2|Dal Makhani x2,2100.0,0.0,2205.0,cash,,True,completed
+ORD-20260822-0411,2026-08-22T13:07:19,delivery,Jeera Rice x3,540.0,0.0,567.0,aggregator,TXN7E1B89DA3F0F,True,completed
+ORD-20260822-0414,2026-08-22T13:08:25,dine_in,Chicken Tikka x2|Veg Biryani x2|Masala Chai x2|Jeera Rice x3|Gulab Jamun x1,2050.0,0.0,2152.5,upi,TXN92DA91A2E240,True,completed
+ORD-20260822-0188,2026-08-22T13:10:46,delivery,Chicken Tikka x2,760.0,0.0,798.0,aggregator,TXND6BD5B3AB869,True,completed
+ORD-20260822-0619,2026-08-22T13:11:20,delivery,Gulab Jamun x3|Mixed Raita x3,690.0,0.0,724.5,upi,TXN60B32AF59C0C,True,completed
+ORD-20260822-0020,2026-08-22T13:12:04,dine_in,Hakka Noodles x1|Masala Chai x1|Butter Naan x1|Hakka Noodles x1|Masala Chai x1,580.0,0.0,609.0,cash,,True,completed
+ORD-20260822-0024,2026-08-22T13:12:42,delivery,Paneer Tikka x1|Veg Manchurian x2|Chilli Paneer x1,1110.0,0.0,1165.5,aggregator,,True,completed
+ORD-20260822-0528,2026-08-22T13:15:32,dine_in,Butter Naan x2|Cold Coffee x2|Masala Papad x2,580.0,0.0,609.0,cash,,True,completed
+ORD-20260822-0014,2026-08-22T13:15:48,dine_in,Cold Coffee x3|Fresh Lime Soda x3|Jeera Rice x2|Paneer Butter Masala x3,2040.0,0.0,2142.0,cash,,True,completed
+ORD-20260822-0502,2026-08-22T13:17:33,takeaway,Chicken Biryani x3|Dal Makhani x3|Chicken Tikka x3,3000.0,0.0,3150.0,cash,,True,completed
+ORD-20260822-0371,2026-08-22T13:18:22,dine_in,Hakka Noodles x3|Butter Naan x1,720.0,138.09,611.01,cash,,True,completed
+ORD-20260822-0205,2026-08-22T13:19:33,dine_in,Chicken Tikka x2,760.0,49.8,745.71,card,TXNAC8112376119,True,completed
+ORD-20260822-0312,2026-08-22T13:20:31,takeaway,Mixed Raita x3|Hakka Noodles x1|Dal Makhani x3,1360.0,0.0,1428.0,cash,,True,completed
+ORD-20260822-0043,2026-08-22T13:21:34,delivery,Mixed Raita x3|Cold Coffee x2|Tandoori Roti x2,730.0,0.0,766.5,aggregator,TXNB49CD12BC1C6,True,completed
+ORD-20260822-0252,2026-08-22T13:25:18,takeaway,Veg Biryani x2|Masala Papad x1,640.0,0.0,672.0,card,TXN949F1467577A,True,completed
+ORD-20260822-0072,2026-08-22T13:26:13,dine_in,Paneer Tikka x3|Cold Coffee x3|Chicken Biryani x2|Dal Makhani x1,2450.0,343.79,2211.52,card,TXN2080A0EAFC73,True,completed
+ORD-20260822-0558,2026-08-22T13:28:05,dine_in,Paneer Tikka x1|Hakka Noodles x3|Cold Coffee x3|Veg Manchurian x1,1690.0,0.0,1774.5,cash,,True,completed
+ORD-20260822-0386,2026-08-22T13:28:35,dine_in,Masala Chai x2|Veg Manchurian x2|Tandoori Roti x3|Veg Manchurian x1,905.0,0.0,950.25,cash,,True,completed
+ORD-20260822-0175,2026-08-22T13:29:07,dine_in,Butter Naan x2|Tandoori Roti x2|Fresh Lime Soda x3|Hakka Noodles x1,680.0,0.0,714.0,upi,,True,completed
+ORD-20260822-0450,2026-08-22T13:29:28,dine_in,Gulab Jamun x2|Veg Biryani x1|Dal Makhani x1|Dal Makhani x3|Fresh Lime Soda x3,1810.0,0.0,1900.5,cash,,True,completed
+ORD-20260822-0276,2026-08-22T13:29:39,dine_in,Fresh Lime Soda x3|Fresh Lime Soda x1|Tandoori Roti x1,395.0,0.0,414.75,cash,,True,completed
+ORD-20260822-0210,2026-08-22T13:29:42,delivery,Fresh Lime Soda x2|Veg Biryani x3|Dal Makhani x3|Gulab Jamun x2,2020.0,0.0,2121.0,aggregator,TXN6E4DE2B02C5E,True,completed
+ORD-20260822-0599,2026-08-22T13:29:42,dine_in,Fresh Lime Soda x1|Chicken Biryani x2,810.0,0.0,850.5,cash,,True,completed
+ORD-20260822-0191,2026-08-22T13:30:24,delivery,Chicken Tikka x2|Cold Coffee x3|Masala Papad x3|Hakka Noodles x3,2110.0,0.0,2215.5,aggregator,TXNA320382DA55D,True,completed
+ORD-20260822-0503,2026-08-22T13:31:01,takeaway,Masala Papad x1|Paneer Butter Masala x1|Masala Chai x1,440.0,0.0,462.0,wallet,TXNC4FB53E607D2,True,completed
+ORD-20260822-0454,2026-08-22T13:31:25,dine_in,Paneer Tikka x1|Gulab Jamun x2|Chilli Paneer x3|Butter Naan x3,1610.0,0.0,1690.5,card,,True,completed
+ORD-20260822-0612,2026-08-22T13:32:06,dine_in,Veg Manchurian x1|Tandoori Roti x1|Jeera Rice x1|Mixed Raita x1|Chicken Biryani x3,1655.0,314.56,1407.46,upi,TXNA4E6DB902C7A,True,completed
+ORD-20260822-0361,2026-08-22T13:33:29,delivery,Veg Biryani x1|Paneer Tikka x1|Tandoori Roti x3|Cold Coffee x2|Paneer Tikka x3,2045.0,0.0,2147.25,upi,TXNB5D664C88C62,True,completed
+ORD-20260822-0448,2026-08-22T13:34:35,dine_in,Chilli Paneer x2|Chicken Tikka x1|Paneer Tikka x3|Paneer Butter Masala x1,2300.0,0.0,2415.0,upi,TXN77E3C66FE98A,True,completed
+ORD-20260822-0250,2026-08-22T13:38:56,dine_in,Veg Biryani x2,560.0,0.0,588.0,upi,TXN53BCBE14A25C,True,completed
+ORD-20260822-0118,2026-08-22T13:39:18,dine_in,Dal Makhani x3,780.0,120.44,692.54,cash,,True,completed
+ORD-20260822-0088,2026-08-22T13:40:11,dine_in,Chicken Biryani x2|Chilli Paneer x3|Chilli Paneer x1,1880.0,0.0,1974.0,upi,,True,completed
+ORD-20260822-0475,2026-08-22T13:40:35,dine_in,Paneer Tikka x2|Chicken Tikka x2|Paneer Tikka x1|Masala Papad x1,1860.0,0.0,1953.0,upi,TXN64EEAB66279A,True,completed
+ORD-20260822-0453,2026-08-22T13:41:58,dine_in,Chicken Biryani x1|Mixed Raita x2|Tandoori Roti x3|Tandoori Roti x2,775.0,0.0,813.75,cash,,True,completed
+ORD-20260822-0529,2026-08-22T13:43:45,delivery,Masala Papad x1,80.0,0.0,84.0,aggregator,TXN4DFDAA75D3D5,True,completed
+ORD-20260822-0025,2026-08-22T13:45:44,dine_in,Dal Makhani x1,260.0,0.0,273.0,cash,,True,completed
+ORD-20260822-0640,2026-08-22T13:46:01,takeaway,Paneer Butter Masala x3|Veg Biryani x1|Tandoori Roti x2|Paneer Butter Masala x1|Fresh Lime Soda x3,1900.0,0.0,1995.0,cash,,True,completed
+ORD-20260822-0216,2026-08-22T13:50:14,dine_in,Hakka Noodles x1,220.0,0.0,231.0,upi,,True,completed
+ORD-20260822-0607,2026-08-22T13:50:14,delivery,Chicken Tikka x1|Fresh Lime Soda x2|Gulab Jamun x1|Hakka Noodles x3,1330.0,0.0,1396.5,cash,,True,completed
+ORD-20260822-0085,2026-08-22T13:53:06,dine_in,Butter Naan x1,60.0,0.0,63.0,upi,,True,completed
+ORD-20260822-0385,2026-08-22T13:57:05,dine_in,Chicken Tikka x2|Veg Biryani x2|Paneer Tikka x1|Jeera Rice x3|Paneer Tikka x2,2880.0,161.2,2854.74,cash,,True,completed
+ORD-20260822-0209,2026-08-22T13:57:34,dine_in,Dal Makhani x2|Tandoori Roti x2|Cold Coffee x1,740.0,0.0,777.0,upi,TXN4336CEECED82,True,completed
+ORD-20260822-0112,2026-08-22T13:59:07,delivery,Veg Biryani x3|Masala Chai x2|Chilli Paneer x3,1790.0,0.0,1879.5,aggregator,TXN0096B45018E3,True,completed
+ORD-20260822-0532,2026-08-22T13:59:37,dine_in,Jeera Rice x2|Butter Naan x2|Masala Papad x3,720.0,0.0,756.0,cash,,True,completed
+ORD-20260822-0351,2026-08-22T14:00:49,dine_in,Mixed Raita x2|Masala Chai x1,280.0,0.0,294.0,upi,,True,completed
+ORD-20260822-0397,2026-08-22T14:01:09,takeaway,Tandoori Roti x2|Paneer Butter Masala x2|Veg Biryani x2|Masala Chai x1|Tandoori Roti x3,1415.0,0.0,1485.75,cash,,True,completed
+ORD-20260822-0142,2026-08-22T14:04:38,delivery,Chilli Paneer x3|Gulab Jamun x2|Mixed Raita x3,1450.0,0.0,1522.5,cash,,True,completed
+ORD-20260822-0272,2026-08-22T14:05:59,dine_in,Veg Manchurian x2,480.0,0.0,504.0,cash,,True,completed
+ORD-20260822-0004,2026-08-22T14:06:18,dine_in,Mixed Raita x1|Mixed Raita x2|Chicken Tikka x3|Dal Makhani x3|Jeera Rice x1,2460.0,0.0,2583.0,card,TXN0CE941CCA9A2,True,completed
+ORD-20260822-0277,2026-08-22T14:06:41,dine_in,Chilli Paneer x3,870.0,0.0,913.5,cash,,True,completed
+ORD-20260822-0100,2026-08-22T14:12:28,dine_in,Chicken Tikka x2,760.0,82.17,711.72,upi,,True,completed
+ORD-20260822-0521,2026-08-22T14:12:54,delivery,Mixed Raita x2|Dal Makhani x2|Masala Chai x1|Veg Manchurian x3|Paneer Butter Masala x3,2480.0,0.0,2604.0,aggregator,TXN1C581B20C2E6,True,completed
+ORD-20260822-0383,2026-08-22T14:15:08,dine_in,Veg Manchurian x3|Paneer Butter Masala x2|Masala Chai x3|Gulab Jamun x2,1700.0,118.24,1690.5,card,,True,completed
+ORD-20260822-0148,2026-08-22T14:16:56,delivery,Hakka Noodles x3|Butter Naan x3|Jeera Rice x3,1380.0,0.0,1449.0,cash,,True,completed
+ORD-20260822-0064,2026-08-22T14:17:51,dine_in,Mixed Raita x2|Veg Manchurian x1|Fresh Lime Soda x2,660.0,0.0,693.0,upi,TXN13462D8CA733,True,completed
+ORD-20260822-0275,2026-08-22T14:18:27,dine_in,Jeera Rice x3|Veg Biryani x1,820.0,74.38,782.9,cash,,True,completed
+ORD-20260822-0587,2026-08-22T14:21:51,dine_in,Gulab Jamun x2|Chicken Tikka x1,600.0,0.0,630.0,cash,,True,completed
+ORD-20260822-0258,2026-08-22T14:22:27,delivery,Masala Papad x1|Paneer Butter Masala x1|Mixed Raita x1,520.0,0.0,546.0,cash,,True,completed
+ORD-20260822-0584,2026-08-22T14:22:28,delivery,Chicken Tikka x2|Gulab Jamun x2|Dal Makhani x3|Chilli Paneer x2|Hakka Noodles x2,2780.0,461.91,2433.99,aggregator,,True,completed
+ORD-20260822-0012,2026-08-22T14:22:34,dine_in,Veg Biryani x3,840.0,0.0,882.0,cash,,True,completed
+ORD-20260822-0057,2026-08-22T14:22:35,takeaway,Chicken Tikka x3|Mixed Raita x1|Butter Naan x3,1440.0,0.0,1512.0,upi,,True,completed
+ORD-20260822-0297,2026-08-22T14:22:43,dine_in,Chicken Tikka x2|Butter Naan x3,940.0,0.0,987.0,card,,True,completed
+ORD-20260822-0243,2026-08-22T14:22:48,dine_in,Veg Manchurian x1|Cold Coffee x3|Masala Chai x3|Masala Papad x1|Gulab Jamun x1,1000.0,0.0,1050.0,upi,TXN7053DB6A392F,True,completed
+ORD-20260822-0287,2026-08-22T14:23:23,dine_in,Dal Makhani x1|Gulab Jamun x3|Butter Naan x1|Gulab Jamun x3|Chilli Paneer x1,1270.0,81.85,1247.56,upi,TXN6917AC4AF31C,True,completed
+ORD-20260822-0151,2026-08-22T14:23:30,takeaway,Chicken Biryani x2,720.0,0.0,756.0,upi,,True,completed
+ORD-20260822-0231,2026-08-22T14:25:05,takeaway,Paneer Butter Masala x1|Dal Makhani x2,840.0,0.0,882.0,upi,TXNF79D98843013,True,completed
+ORD-20260822-0452,2026-08-22T14:26:29,delivery,Fresh Lime Soda x1|Chilli Paneer x2|Fresh Lime Soda x2,850.0,64.54,824.73,aggregator,TXNC78682F3CBB4,True,completed
+ORD-20260822-0609,2026-08-22T14:27:29,delivery,Veg Manchurian x1|Chilli Paneer x2|Dal Makhani x1|Mixed Raita x1,1200.0,139.88,1113.13,aggregator,,True,completed
+ORD-20260822-0282,2026-08-22T14:29:02,dine_in,Chicken Tikka x1|Mixed Raita x3|Jeera Rice x3|Masala Chai x1,1320.0,119.61,1260.41,card,TXN041892AD7F37,True,completed
+ORD-20260822-0501,2026-08-22T14:30:29,delivery,Hakka Noodles x2|Veg Manchurian x3|Paneer Tikka x2,1840.0,0.0,1932.0,upi,TXNB4841750CCD2,True,completed
+ORD-20260822-0227,2026-08-22T14:30:30,dine_in,Veg Manchurian x1|Jeera Rice x1|Veg Biryani x1,700.0,0.0,735.0,upi,,True,completed
+ORD-20260822-0120,2026-08-22T14:30:41,dine_in,Tandoori Roti x2|Chilli Paneer x3,940.0,124.19,798.0,card,,True,completed
+ORD-20260822-0499,2026-08-22T14:31:22,delivery,Paneer Tikka x3|Jeera Rice x2,1380.0,0.0,1449.0,aggregator,TXN4226402CEBD3,True,completed
+ORD-20260822-0490,2026-08-22T14:33:35,dine_in,Hakka Noodles x1|Jeera Rice x2|Butter Naan x1,640.0,0.0,672.0,upi,,True,completed
+ORD-20260822-0123,2026-08-22T14:33:53,dine_in,Hakka Noodles x2|Tandoori Roti x3|Chicken Biryani x3,1625.0,0.0,1706.25,cash,,True,completed
+ORD-20260822-0561,2026-08-22T14:36:01,takeaway,Masala Papad x1|Gulab Jamun x3,410.0,0.0,430.5,upi,TXNEE06360F0C80,True,completed
+ORD-20260822-0537,2026-08-22T14:37:14,dine_in,Chilli Paneer x3|Mixed Raita x2,1110.0,118.32,1041.26,upi,,True,completed
+ORD-20260822-0320,2026-08-22T14:38:04,dine_in,Veg Biryani x1|Gulab Jamun x1|Paneer Tikka x2|Tandoori Roti x3|Hakka Noodles x3,1835.0,0.0,1926.75,cash,,True,completed
+ORD-20260822-0214,2026-08-22T14:38:37,delivery,Veg Manchurian x3|Jeera Rice x3|Chicken Tikka x3|Paneer Butter Masala x2|Fresh Lime Soda x3,3310.0,0.0,3475.5,wallet,TXN76F79771EDE8,True,completed
+ORD-20260822-0076,2026-08-22T14:40:43,delivery,Jeera Rice x1,180.0,0.0,2433.99,aggregator,,True,completed
+ORD-20260822-0026,2026-08-22T14:42:04,takeaway,Fresh Lime Soda x3|Fresh Lime Soda x1|Paneer Tikka x1|Gulab Jamun x3|Paneer Tikka x3,2050.0,0.0,2152.5,upi,TXN4BC94EB219B5,True,completed
+ORD-20260822-0070,2026-08-22T14:43:28,delivery,Jeera Rice x2|Chicken Biryani x1|Mixed Raita x3|Veg Biryani x2|Masala Papad x1,1720.0,0.0,1806.0,upi,TXN1B923A355250,True,completed
+ORD-20260822-0394,2026-08-22T14:43:56,dine_in,Jeera Rice x2|Paneer Tikka x3|Masala Papad x2|Cold Coffee x3|Chilli Paneer x2,2570.0,0.0,2698.5,upi,TXNDC6D93FBDB4A,True,completed
+ORD-20260822-0342,2026-08-22T14:45:11,dine_in,Mixed Raita x2|Gulab Jamun x3|Butter Naan x2|Cold Coffee x2|Chilli Paneer x3,1860.0,0.0,1953.0,upi,TXN2529A618B7D2,True,completed
+ORD-20260822-0129,2026-08-22T14:46:20,dine_in,Masala Chai x3|Jeera Rice x1,300.0,0.0,315.0,upi,,True,completed
+ORD-20260822-0183,2026-08-22T14:46:58,dine_in,Fresh Lime Soda x2|Paneer Tikka x1,520.0,0.0,546.0,upi,,True,completed
+ORD-20260822-0093,2026-08-22T14:48:44,takeaway,Chicken Tikka x1|Cold Coffee x3,830.0,0.0,871.5,upi,TXN5BA429370A35,True,completed
+ORD-20260822-0033,2026-08-22T14:49:09,dine_in,Dal Makhani x3,780.0,0.0,819.0,cash,,True,completed
+ORD-20260822-0301,2026-08-22T14:49:41,dine_in,Dal Makhani x2|Mixed Raita x2,760.0,0.0,798.0,card,,True,completed
+ORD-20260822-0242,2026-08-22T14:50:54,delivery,Hakka Noodles x2,440.0,0.0,462.0,aggregator,TXNB062060D59D2,True,completed
+ORD-20260822-0051,2026-08-22T14:51:31,delivery,Gulab Jamun x2|Chicken Biryani x1|Paneer Tikka x1|Paneer Butter Masala x3|Chilli Paneer x2,2460.0,0.0,2583.0,aggregator,TXN1DC36C87DC78,True,completed
+ORD-20260822-0315,2026-08-22T14:52:46,dine_in,Veg Manchurian x1,240.0,37.39,212.74,upi,,True,completed
+ORD-20260822-0196,2026-08-22T14:52:57,dine_in,Veg Biryani x1|Chilli Paneer x2|Tandoori Roti x2,930.0,0.0,976.5,upi,TXNB4BBA99A775B,True,completed
+ORD-20260822-0548,2026-08-22T14:55:10,dine_in,Mixed Raita x2|Masala Papad x2|Paneer Butter Masala x3|Masala Papad x2|Masala Papad x2,1680.0,0.0,1501.5,upi,,True,completed
+ORD-20260822-0606,2026-08-22T14:55:53,dine_in,Mixed Raita x3|Paneer Butter Masala x3|Tandoori Roti x2|Cold Coffee x2,1690.0,0.0,1774.5,cash,,True,completed
+ORD-20260822-0304,2026-08-22T14:58:18,delivery,Butter Naan x1|Masala Papad x3,300.0,0.0,315.0,aggregator,TXN4A8BB814C984,True,completed
+ORD-20260822-0302,2026-08-22T14:59:24,delivery,Gulab Jamun x2|Veg Biryani x2|Dal Makhani x1|Dal Makhani x1|Veg Biryani x1,1580.0,0.0,1659.0,aggregator,TXNEC844DEFF170,True,completed
+ORD-20260822-0493,2026-08-22T15:03:26,dine_in,Jeera Rice x3|Chicken Biryani x2|Veg Biryani x3|Veg Manchurian x3|Dal Makhani x3,3600.0,0.0,3780.0,upi,,True,completed
+ORD-20260822-0589,2026-08-22T15:06:18,dine_in,Masala Chai x1,40.0,0.0,42.0,upi,,True,completed
+ORD-20260822-0267,2026-08-22T15:08:16,dine_in,Veg Biryani x3,840.0,0.0,882.0,upi,,True,completed
+ORD-20260822-0078,2026-08-22T15:08:34,delivery,Masala Chai x2|Chilli Paneer x2,660.0,0.0,693.0,wallet,TXNB326793C87DE,True,completed
+ORD-20260822-0286,2026-08-22T15:12:02,dine_in,Hakka Noodles x3|Hakka Noodles x1|Gulab Jamun x3|Jeera Rice x3|Hakka Noodles x1,1970.0,0.0,2068.5,upi,,True,completed
+ORD-20260822-0179,2026-08-22T15:14:43,delivery,Chilli Paneer x2|Chilli Paneer x1|Dal Makhani x1,1130.0,0.0,1186.5,aggregator,TXN3B2A593AD7B7,True,completed
+ORD-20260822-0418,2026-08-22T15:14:52,delivery,Chilli Paneer x2|Chicken Tikka x2|Gulab Jamun x2,1560.0,0.0,1638.0,cash,,True,completed
+ORD-20260822-0073,2026-08-22T15:15:11,delivery,Hakka Noodles x3|Mixed Raita x3,1020.0,0.0,2215.5,aggregator,,True,completed
+ORD-20260822-0169,2026-08-22T15:15:35,dine_in,Veg Biryani x1|Cold Coffee x2|Jeera Rice x1,760.0,0.0,798.0,cash,,True,completed
+ORD-20260822-0432,2026-08-22T15:18:57,dine_in,Masala Papad x2,160.0,0.0,168.0,card,TXNB4F4775C486F,True,completed
+ORD-20260822-0616,2026-08-22T15:22:00,takeaway,Veg Biryani x3|Chilli Paneer x1|Mixed Raita x3|Tandoori Roti x3|Veg Biryani x1,1875.0,350.26,1600.98,upi,TXN2157E605C2A1,True,completed
+ORD-20260822-0438,2026-08-22T15:22:56,delivery,Masala Papad x2|Butter Naan x2,280.0,17.09,276.06,aggregator,TXNAB55FB2AF4FB,True,completed
+ORD-20260822-0261,2026-08-22T15:23:08,dine_in,Jeera Rice x1|Chilli Paneer x2|Veg Biryani x2|Fresh Lime Soda x2,1500.0,0.0,1575.0,card,TXN0BCED5D07D64,True,completed
+ORD-20260822-0419,2026-08-22T15:23:09,dine_in,Fresh Lime Soda x1|Chilli Paneer x2|Hakka Noodles x1|Fresh Lime Soda x3,1160.0,0.0,1218.0,upi,,True,completed
+ORD-20260822-0047,2026-08-22T15:23:50,dine_in,Veg Manchurian x1|Masala Papad x3|Veg Biryani x2,1040.0,0.0,1092.0,upi,,True,completed
+ORD-20260822-0423,2026-08-22T15:27:12,takeaway,Hakka Noodles x2|Cold Coffee x2|Butter Naan x1,800.0,140.99,691.96,cash,,True,completed
+ORD-20260822-0533,2026-08-22T15:30:45,delivery,Jeera Rice x1|Chicken Tikka x1|Butter Naan x1|Tandoori Roti x3|Tandoori Roti x1,760.0,0.0,798.0,card,TXNB52C381FCE01,True,completed
+ORD-20260822-0011,2026-08-22T15:31:33,delivery,Dal Makhani x3|Fresh Lime Soda x1,870.0,0.0,913.5,aggregator,TXNB78C2F91CA72,True,completed
+ORD-20260822-0478,2026-08-22T15:32:33,delivery,Dal Makhani x1,260.0,0.0,1165.5,aggregator,,True,completed
+ORD-20260822-0583,2026-08-22T15:33:09,dine_in,Paneer Tikka x3|Mixed Raita x1,1140.0,73.77,1119.54,cash,,True,completed
+ORD-20260822-0536,2026-08-22T15:36:39,delivery,Hakka Noodles x3|Dal Makhani x3|Paneer Butter Masala x1|Paneer Tikka x3,2780.0,403.53,2495.29,aggregator,TXNE44C0368BF64,True,completed
+ORD-20260822-0410,2026-08-22T15:38:44,dine_in,Butter Naan x1|Butter Naan x2|Gulab Jamun x3,510.0,0.0,535.5,upi,,True,completed
+ORD-20260822-0084,2026-08-22T15:39:24,delivery,Masala Chai x3|Masala Chai x2|Tandoori Roti x1|Masala Papad x2|Chilli Paneer x3,1265.0,203.6,1114.47,card,TXN5210252B4D9C,True,completed
+ORD-20260822-0097,2026-08-22T15:40:35,dine_in,Masala Papad x1|Masala Papad x2|Paneer Butter Masala x3|Veg Manchurian x3,1920.0,0.0,2016.0,upi,TXN6FBA01DC26B4,True,completed
+ORD-20260822-0050,2026-08-22T15:43:20,dine_in,Mixed Raita x3,360.0,26.15,350.54,upi,,True,completed
+ORD-20260822-0348,2026-08-22T15:43:44,delivery,Fresh Lime Soda x1|Paneer Tikka x3,1110.0,0.0,1165.5,aggregator,,True,completed
+ORD-20260822-0150,2026-08-22T15:45:17,takeaway,Veg Manchurian x2|Chicken Biryani x2|Chicken Biryani x3,2280.0,286.37,2093.31,cash,,True,completed
+ORD-20260822-0234,2026-08-22T15:45:25,takeaway,Mixed Raita x1,120.0,9.48,116.05,cash,,True,completed
+ORD-20260822-0101,2026-08-22T15:45:57,delivery,Hakka Noodles x3|Chicken Biryani x1|Tandoori Roti x1,1055.0,65.69,1038.78,aggregator,TXNB39FEF090BE0,True,completed
+ORD-20260822-0044,2026-08-22T15:47:17,dine_in,Veg Biryani x3|Chicken Biryani x1,1200.0,0.0,693.0,upi,,True,completed
+ORD-20260822-0157,2026-08-22T15:48:07,takeaway,Jeera Rice x1|Veg Biryani x1|Jeera Rice x2,820.0,0.0,861.0,cash,,True,completed
+ORD-20260822-0479,2026-08-22T15:48:23,takeaway,Cold Coffee x1|Veg Biryani x1,430.0,0.0,451.5,upi,,True,completed
+ORD-20260822-0285,2026-08-22T15:48:27,dine_in,Tandoori Roti x1|Chicken Tikka x2|Tandoori Roti x1,830.0,0.0,871.5,upi,,True,completed
+ORD-20260822-0126,2026-08-22T15:49:21,dine_in,Masala Papad x1,80.0,0.0,84.0,cash,,True,completed
+ORD-20260822-0551,2026-08-22T15:50:14,dine_in,Chicken Tikka x2,760.0,0.0,798.0,wallet,TXN73C6AAFB8A80,True,completed
+ORD-20260822-0149,2026-08-22T15:51:03,dine_in,Mixed Raita x3|Tandoori Roti x2|Chicken Biryani x3|Mixed Raita x1|Mixed Raita x3,1990.0,387.45,1682.68,wallet,TXN1968AD9AD928,True,completed
+ORD-20260822-0038,2026-08-22T15:53:28,dine_in,Cold Coffee x2|Chilli Paneer x3|Dal Makhani x1,1430.0,0.0,1501.5,upi,,True,completed
+ORD-20260822-0481,2026-08-22T15:55:45,takeaway,Gulab Jamun x2,220.0,0.0,189.0,upi,,True,completed
+ORD-20260822-0353,2026-08-22T15:56:38,dine_in,Tandoori Roti x2|Veg Manchurian x2|Veg Biryani x3,1390.0,0.0,1459.5,upi,TXNCD08144C34AC,True,completed
+ORD-20260822-0164,2026-08-22T15:57:14,dine_in,Chilli Paneer x2,580.0,0.0,609.0,upi,,True,completed
+ORD-20260822-0165,2026-08-22T15:57:49,delivery,Gulab Jamun x1,110.0,0.0,115.5,aggregator,TXN52B45E69E4D0,True,completed
+ORD-20260822-0557,2026-08-22T15:58:43,takeaway,Fresh Lime Soda x3|Hakka Noodles x2|Jeera Rice x3|Masala Chai x2,1330.0,0.0,1396.5,upi,,True,completed
+ORD-20260822-0190,2026-08-22T15:59:03,delivery,Masala Papad x2|Mixed Raita x3|Fresh Lime Soda x2|Mixed Raita x2|Veg Biryani x3,1780.0,0.0,1869.0,aggregator,TXN2D27A42C1494,False,cancelled
+ORD-20260822-0565,2026-08-22T15:59:48,delivery,Fresh Lime Soda x1|Butter Naan x2|Paneer Butter Masala x3|Tandoori Roti x1,1205.0,0.0,1265.25,cash,,True,completed
+ORD-20260822-0311,2026-08-22T16:01:40,dine_in,Mixed Raita x3|Tandoori Roti x3|Mixed Raita x2|Paneer Tikka x3|Tandoori Roti x2,1795.0,145.77,1731.69,upi,TXNE783155817B0,True,completed
+ORD-20260822-0447,2026-08-22T16:01:40,delivery,Jeera Rice x1|Chicken Tikka x2|Fresh Lime Soda x3|Chilli Paneer x2,1790.0,0.0,1879.5,aggregator,TXNCE493F6D2CB7,True,completed
+ORD-20260822-0522,2026-08-22T16:03:04,takeaway,Fresh Lime Soda x2|Dal Makhani x3,960.0,0.0,1008.0,card,,True,completed
+ORD-20260822-0107,2026-08-22T16:03:48,takeaway,Paneer Tikka x1|Paneer Butter Masala x1,660.0,0.0,693.0,upi,,True,completed
+ORD-20260822-0137,2026-08-22T16:05:17,delivery,Chilli Paneer x2|Hakka Noodles x2|Gulab Jamun x2|Paneer Butter Masala x1,1560.0,0.0,1638.0,aggregator,TXNEF7ECBDC7C50,True,completed
+ORD-20260822-0314,2026-08-22T16:05:51,takeaway,Masala Chai x3|Hakka Noodles x2,560.0,30.33,556.15,upi,,True,completed
+ORD-20260822-0002,2026-08-22T16:06:27,delivery,Fresh Lime Soda x2|Jeera Rice x3|Paneer Butter Masala x2,1360.0,0.0,1428.0,aggregator,,True,completed
+ORD-20260822-0346,2026-08-22T16:08:11,delivery,Tandoori Roti x2|Masala Papad x1|Veg Biryani x2,710.0,0.0,745.5,aggregator,TXNB7BC42AA86EC,True,completed
+ORD-20260822-0347,2026-08-22T16:08:38,takeaway,Tandoori Roti x2|Dal Makhani x2|Chicken Biryani x3,1670.0,0.0,1753.5,wallet,,True,completed
+ORD-20260822-0217,2026-08-22T16:10:09,delivery,Veg Manchurian x3,720.0,0.0,756.0,upi,,True,completed
+ORD-20260822-0590,2026-08-22T16:11:12,dine_in,Hakka Noodles x1|Veg Manchurian x2|Jeera Rice x2|Hakka Noodles x2,1500.0,0.0,1575.0,cash,,True,completed
+ORD-20260822-0109,2026-08-22T16:11:57,dine_in,Mixed Raita x3|Jeera Rice x3|Mixed Raita x2|Masala Chai x2|Chilli Paneer x3,2090.0,388.22,1786.87,upi,,True,completed
+ORD-20260822-0130,2026-08-22T16:13:16,delivery,Chicken Biryani x2,720.0,38.33,715.75,cash,,True,completed
+ORD-20260822-0398,2026-08-22T16:13:26,takeaway,Paneer Tikka x2,680.0,0.0,714.0,upi,,True,completed
+ORD-20260822-0284,2026-08-22T16:14:22,takeaway,Fresh Lime Soda x2,180.0,0.0,189.0,upi,,True,completed
+ORD-20260822-0192,2026-08-22T16:15:09,dine_in,Chilli Paneer x2|Fresh Lime Soda x2|Cold Coffee x1,910.0,0.0,955.5,card,TXN1143B94ED93B,True,completed
+ORD-20260822-0396,2026-08-22T16:16:29,dine_in,Masala Papad x3,240.0,0.0,252.0,cash,,True,completed
+ORD-20260822-0408,2026-08-22T16:18:29,takeaway,Mixed Raita x2|Butter Naan x2|Cold Coffee x3|Chicken Tikka x2,1570.0,0.0,1648.5,cash,,True,completed
+ORD-20260822-0604,2026-08-22T16:21:17,dine_in,Dal Makhani x3|Tandoori Roti x2|Paneer Butter Masala x3|Paneer Butter Masala x1|Masala Papad x3,2370.0,0.0,2488.5,card,TXNF290985AF734,True,cancelled
+ORD-20260822-0555,2026-08-22T16:21:21,dine_in,Hakka Noodles x3,660.0,0.0,693.0,cash,,True,completed
+ORD-20260822-0298,2026-08-22T16:21:25,delivery,Gulab Jamun x2|Butter Naan x2|Paneer Tikka x3|Veg Biryani x2|Tandoori Roti x3,2025.0,0.0,2126.25,upi,,True,completed
+ORD-20260822-0074,2026-08-22T16:22:16,dine_in,Gulab Jamun x3|Masala Papad x2|Veg Biryani x3|Paneer Tikka x2|Veg Biryani x1,2290.0,0.0,2404.5,upi,TXNCF308352503A,True,completed
+ORD-20260822-0177,2026-08-22T16:24:08,takeaway,Chicken Biryani x3,1080.0,0.0,1134.0,cash,,True,completed
+ORD-20260822-0139,2026-08-22T16:25:15,delivery,Jeera Rice x3|Tandoori Roti x2|Jeera Rice x2|Chicken Tikka x3,2110.0,0.0,2215.5,aggregator,,True,completed
+ORD-20260822-0244,2026-08-22T16:30:22,takeaway,Masala Chai x2|Dal Makhani x3|Chicken Biryani x3|Paneer Tikka x3,2960.0,0.0,3108.0,upi,,True,completed
+ORD-20260822-0262,2026-08-22T16:31:31,takeaway,Paneer Butter Masala x2|Gulab Jamun x2|Mixed Raita x1,980.0,0.0,1029.0,cash,,True,completed
+ORD-20260822-0523,2026-08-22T16:33:57,delivery,Masala Chai x3,120.0,0.0,126.0,cash,,True,completed
+ORD-20260822-0091,2026-08-22T16:35:00,dine_in,Cold Coffee x3|Masala Papad x3|Chicken Tikka x1,1070.0,0.0,1123.5,card,TXNC381DD597E55,True,completed
+ORD-20260822-0620,2026-08-22T16:36:21,delivery,Chicken Biryani x1|Fresh Lime Soda x1|Veg Biryani x2|Tandoori Roti x3|Paneer Butter Masala x3,2075.0,0.0,2178.75,aggregator,TXN8184D92FE81E,True,completed
+ORD-20260822-0603,2026-08-22T16:36:23,dine_in,Hakka Noodles x1|Paneer Butter Masala x3|Hakka Noodles x1|Gulab Jamun x1,1510.0,0.0,1585.5,cash,,True,completed
+ORD-20260822-0241,2026-08-22T16:39:02,dine_in,Paneer Butter Masala x3|Chicken Tikka x1,1340.0,0.0,1407.0,upi,,True,completed
+ORD-20260822-0056,2026-08-22T16:40:16,dine_in,Veg Biryani x3|Chicken Biryani x2|Paneer Butter Masala x1|Masala Chai x3|Jeera Rice x1,2180.0,0.0,2289.0,upi,,True,completed
+ORD-20260822-0114,2026-08-22T16:40:33,takeaway,Fresh Lime Soda x3|Paneer Butter Masala x1,590.0,0.0,619.5,cash,,True,completed
+ORD-20260822-0068,2026-08-22T16:41:33,dine_in,Paneer Tikka x2|Dal Makhani x1|Hakka Noodles x3,1600.0,186.69,1483.98,upi,,True,completed
+ORD-20260822-0071,2026-08-22T16:41:34,delivery,Paneer Tikka x3|Chilli Paneer x2,1600.0,0.0,1680.0,aggregator,TXNF4D25540ED58,True,completed
+ORD-20260822-0500,2026-08-22T16:42:27,dine_in,Chilli Paneer x2|Butter Naan x1|Jeera Rice x2,1000.0,0.0,1050.0,upi,,True,completed
+ORD-20260822-0636,2026-08-22T16:43:21,takeaway,Chicken Biryani x1|Hakka Noodles x1,580.0,0.0,609.0,upi,,True,completed
+ORD-20260822-0249,2026-08-22T16:44:24,takeaway,Masala Papad x2,160.0,9.95,157.55,upi,,True,completed
+ORD-20260822-0306,2026-08-22T16:44:46,delivery,Tandoori Roti x1|Hakka Noodles x3|Masala Papad x3|Mixed Raita x1|Veg Biryani x2,1615.0,0.0,1695.75,upi,,True,completed
+ORD-20260822-0010,2026-08-22T16:49:25,delivery,Fresh Lime Soda x3|Fresh Lime Soda x1|Masala Papad x3|Chicken Tikka x2,1360.0,0.0,1428.0,aggregator,TXNEE87E8A2D75C,True,completed
+ORD-20260822-0189,2026-08-22T16:49:30,dine_in,Tandoori Roti x2,70.0,0.0,73.5,card,TXN5B44E1F07E49,True,completed
+ORD-20260822-0356,2026-08-22T16:50:26,dine_in,Gulab Jamun x3|Paneer Tikka x2|Veg Manchurian x1|Paneer Butter Masala x3,2210.0,0.0,2320.5,upi,,True,completed
+ORD-20260822-0289,2026-08-22T16:50:56,takeaway,Masala Chai x3|Paneer Butter Masala x2|Veg Biryani x1|Butter Naan x2|Masala Papad x1,1240.0,0.0,1302.0,card,TXN61248799F033,True,completed
+ORD-20260822-0403,2026-08-22T16:53:28,dine_in,Fresh Lime Soda x2|Hakka Noodles x3,840.0,0.0,882.0,upi,TXN1FC94CBAEA88,True,completed
+ORD-20260822-0228,2026-08-22T16:54:06,takeaway,Veg Biryani x3|Chicken Tikka x2|Veg Manchurian x1,1840.0,0.0,1932.0,upi,,True,completed
+ORD-20260822-0441,2026-08-22T16:54:27,delivery,Chicken Biryani x2|Jeera Rice x2,1080.0,0.0,1008.0,card,,True,completed
+ORD-20260822-0494,2026-08-22T16:54:40,dine_in,Jeera Rice x1|Chicken Biryani x1,540.0,0.0,567.0,upi,,True,completed
+ORD-20260822-0569,2026-08-22T16:57:24,delivery,Chicken Biryani x2|Butter Naan x2|Veg Biryani x3|Veg Biryani x1,1960.0,115.21,1937.03,cash,,True,completed
+ORD-20260822-0516,2026-08-22T16:58:59,dine_in,Veg Biryani x3|Tandoori Roti x2,910.0,0.0,955.5,cash,,True,completed
+ORD-20260822-0143,2026-08-22T17:00:15,dine_in,Masala Chai x1|Fresh Lime Soda x1|Gulab Jamun x1|Chicken Tikka x3,1380.0,0.0,1449.0,upi,,True,completed
+ORD-20260822-0610,2026-08-22T17:01:37,delivery,Chicken Tikka x2,760.0,0.0,798.0,cash,,True,completed
+ORD-20260822-0489,2026-08-22T17:01:52,takeaway,Mixed Raita x1|Chicken Tikka x1|Veg Biryani x3|Jeera Rice x2|Veg Biryani x2,2260.0,0.0,2373.0,card,TXN3EC887B71750,True,completed
+ORD-20260822-0316,2026-08-22T17:02:00,delivery,Veg Manchurian x3|Masala Chai x1,760.0,0.0,798.0,aggregator,TXN400E16CB5B00,True,completed
+ORD-20260822-0305,2026-08-22T17:02:02,takeaway,Hakka Noodles x2,440.0,29.48,431.05,card,TXNC49F3235FD52,True,completed
+ORD-20260822-0476,2026-08-22T17:02:18,delivery,Chicken Tikka x1,380.0,0.0,399.0,aggregator,TXNBAB907507A25,True,completed
+ORD-20260822-0077,2026-08-22T17:02:32,takeaway,Cold Coffee x1|Chicken Biryani x3,1230.0,0.0,1291.5,card,TXN72DCD619E0CC,True,completed
+ORD-20260822-0367,2026-08-22T17:03:25,delivery,Mixed Raita x3|Tandoori Roti x1|Paneer Tikka x2|Veg Biryani x1,1355.0,0.0,1422.75,aggregator,TXN1D622E412BF7,True,completed
+ORD-20260822-0300,2026-08-22T17:04:04,dine_in,Veg Manchurian x2|Veg Biryani x2|Veg Manchurian x1|Hakka Noodles x2,1720.0,0.0,1806.0,upi,TXN45D1FC579B7D,True,completed
+ORD-20260822-0307,2026-08-22T17:04:25,delivery,Butter Naan x2|Gulab Jamun x3,450.0,22.86,448.5,aggregator,TXN44A8D93A5DD1,True,completed
+ORD-20260822-0309,2026-08-22T17:05:53,takeaway,Chicken Tikka x1|Fresh Lime Soda x1|Gulab Jamun x3|Fresh Lime Soda x1,890.0,0.0,934.5,upi,,True,completed
+ORD-20260822-0059,2026-08-22T17:07:15,delivery,Mixed Raita x3|Gulab Jamun x2,580.0,0.0,609.0,aggregator,TXN09B36753DC30,True,completed
+ORD-20260822-0472,2026-08-22T17:11:27,dine_in,Masala Papad x1|Cold Coffee x3|Gulab Jamun x2,750.0,0.0,787.5,cash,,False,voided
+ORD-20260822-0187,2026-08-22T17:12:36,dine_in,Hakka Noodles x3|Mixed Raita x2|Cold Coffee x3,1350.0,0.0,1417.5,card,TXN64A6C8E42A62,True,completed
+ORD-20260822-0202,2026-08-22T17:14:27,dine_in,Veg Biryani x2|Veg Biryani x2|Jeera Rice x2|Cold Coffee x3|Chicken Tikka x3,3070.0,0.0,3223.5,upi,,True,completed
+ORD-20260822-0186,2026-08-22T17:14:42,dine_in,Paneer Tikka x1|Veg Manchurian x2|Mixed Raita x1,940.0,82.37,900.51,upi,,True,completed
+ORD-20260822-0621,2026-08-22T17:16:27,dine_in,Fresh Lime Soda x2|Gulab Jamun x2,400.0,0.0,420.0,card,TXN96C0E0DEDD90,True,cancelled
+ORD-20260822-0362,2026-08-22T17:21:32,delivery,Dal Makhani x2|Gulab Jamun x1|Jeera Rice x2|Gulab Jamun x1|Chilli Paneer x2,1680.0,0.0,1764.0,aggregator,TXN4301DDA4DCD9,True,completed
+ORD-20260822-0497,2026-08-22T17:23:50,dine_in,Chicken Tikka x1|Chilli Paneer x3,1250.0,0.0,1312.5,upi,,True,completed
+ORD-20260822-0451,2026-08-22T17:30:47,delivery,Mixed Raita x2|Dal Makhani x3|Butter Naan x3,1200.0,0.0,1260.0,aggregator,TXN1F7B64B1B7AF,True,completed
+ORD-20260822-0159,2026-08-22T17:30:56,dine_in,Chicken Tikka x2|Chicken Tikka x2|Tandoori Roti x3|Paneer Butter Masala x3,2585.0,0.0,2714.25,card,TXN57ADA6C26091,True,completed
+ORD-20260822-0562,2026-08-22T17:32:29,delivery,Chilli Paneer x2|Chilli Paneer x2,1160.0,0.0,1218.0,upi,,True,completed
+ORD-20260822-0549,2026-08-22T17:32:45,delivery,Chicken Biryani x3,1080.0,0.0,1134.0,aggregator,TXN200FD70AAA90,True,completed
+ORD-20260822-0597,2026-08-22T17:36:08,delivery,Butter Naan x2|Paneer Butter Masala x2|Chicken Biryani x2,1480.0,127.04,1420.61,aggregator,TXND7DBB56DA61D,True,completed
+ORD-20260822-0424,2026-08-22T17:36:21,dine_in,Paneer Tikka x3|Fresh Lime Soda x1|Paneer Tikka x1|Paneer Tikka x2,2130.0,0.0,2236.5,cash,,True,completed
+ORD-20260822-0358,2026-08-22T17:37:21,delivery,Dal Makhani x3,780.0,0.0,819.0,aggregator,TXNAA2D78DADDE7,True,completed
+ORD-20260822-0498,2026-08-22T17:38:37,takeaway,Masala Chai x3,120.0,0.0,126.0,upi,TXN80F7DAA75E3D,True,completed
+ORD-20260822-0422,2026-08-22T17:39:25,delivery,Veg Manchurian x1|Hakka Noodles x1|Gulab Jamun x1|Masala Papad x2|Mixed Raita x2,970.0,0.0,1018.5,aggregator,TXN92351FB8527E,True,completed
+ORD-20260822-0115,2026-08-22T17:42:31,delivery,Veg Biryani x1|Fresh Lime Soda x3|Mixed Raita x3,910.0,0.0,955.5,aggregator,TXNBE948E43EB56,True,completed
+ORD-20260822-0127,2026-08-22T17:45:37,takeaway,Veg Manchurian x1,240.0,0.0,252.0,cash,,True,completed
+ORD-20260822-0023,2026-08-22T17:46:29,dine_in,Cold Coffee x3|Hakka Noodles x1|Butter Naan x2|Gulab Jamun x3|Gulab Jamun x1,1230.0,81.37,567.0,upi,,True,completed
+ORD-20260822-0399,2026-08-22T17:47:00,delivery,Paneer Butter Masala x2|Paneer Tikka x3|Dal Makhani x2|Gulab Jamun x3|Butter Naan x2,2630.0,273.51,2474.31,upi,,True,completed
+ORD-20260822-0600,2026-08-22T17:47:12,dine_in,Paneer Butter Masala x3|Fresh Lime Soda x2,1140.0,93.84,1098.47,upi,,True,completed
+ORD-20260822-0339,2026-08-22T17:47:51,dine_in,Dal Makhani x2,520.0,0.0,546.0,cash,,True,completed
+ORD-20260822-0333,2026-08-22T17:49:59,dine_in,Veg Manchurian x1|Chicken Biryani x3|Chicken Tikka x3,2460.0,0.0,2583.0,upi,TXNFC26C9A458D3,True,completed
+ORD-20260822-0541,2026-08-22T17:50:28,dine_in,Chicken Tikka x3|Chicken Tikka x1|Chilli Paneer x2|Chicken Biryani x3|Paneer Butter Masala x3,4140.0,377.32,3950.81,upi,,True,completed
+ORD-20260822-0265,2026-08-22T17:50:33,takeaway,Paneer Butter Masala x1|Jeera Rice x1,500.0,0.0,525.0,cash,,True,completed
+ORD-20260822-0171,2026-08-22T17:53:03,dine_in,Gulab Jamun x2|Veg Biryani x1|Veg Manchurian x1,740.0,0.0,777.0,cash,,True,completed
+ORD-20260822-0324,2026-08-22T17:53:29,takeaway,Fresh Lime Soda x3|Tandoori Roti x3,375.0,72.36,317.77,cash,,True,completed
+ORD-20260822-0598,2026-08-22T17:53:31,delivery,Cold Coffee x3|Paneer Tikka x3|Paneer Tikka x2|Butter Naan x2|Veg Biryani x1,2550.0,0.0,2677.5,cash,,True,completed
+ORD-20260822-0437,2026-08-22T17:54:03,takeaway,Veg Biryani x1,280.0,0.0,294.0,cash,,True,completed
+ORD-20260822-0574,2026-08-22T17:55:25,takeaway,Fresh Lime Soda x1|Hakka Noodles x1|Mixed Raita x2,550.0,0.0,577.5,cash,,True,completed
+ORD-20260822-0283,2026-08-22T17:57:05,dine_in,Tandoori Roti x3|Hakka Noodles x2|Chicken Tikka x3|Cold Coffee x3|Chicken Tikka x3,3275.0,0.0,3438.75,card,TXNB17255F4CDB2,True,completed
+ORD-20260822-0290,2026-08-22T17:58:00,delivery,Paneer Butter Masala x3|Paneer Tikka x1|Paneer Butter Masala x2|Gulab Jamun x2|Masala Papad x1,2240.0,0.0,2352.0,upi,TXNA55B40BB654E,True,completed
+ORD-20260822-0168,2026-08-22T17:58:04,takeaway,Dal Makhani x1,260.0,0.0,273.0,upi,TXNBF925FEEFF41,True,completed
+ORD-20260822-0534,2026-08-22T17:58:14,dine_in,Jeera Rice x1|Dal Makhani x1,440.0,0.0,462.0,upi,TXNE346BDC0165F,True,completed
+ORD-20260822-0443,2026-08-22T17:58:27,dine_in,Paneer Tikka x3|Gulab Jamun x3,1350.0,0.0,1417.5,cash,,True,completed
+ORD-20260822-0113,2026-08-22T18:00:03,dine_in,Gulab Jamun x3|Cold Coffee x3|Butter Naan x2|Tandoori Roti x2,970.0,0.0,1018.5,upi,,True,completed
+ORD-20260822-0146,2026-08-22T18:00:41,takeaway,Butter Naan x2|Tandoori Roti x1|Butter Naan x1,215.0,0.0,225.75,upi,TXN30C7B86C541C,True,voided
+ORD-20260822-0182,2026-08-22T18:02:27,takeaway,Chicken Biryani x1,360.0,0.0,378.0,cash,,True,completed
+ORD-20260822-0631,2026-08-22T18:03:49,delivery,Paneer Butter Masala x3|Tandoori Roti x2|Chilli Paneer x2|Chilli Paneer x1|Hakka Noodles x3,2560.0,0.0,2688.0,aggregator,TXNCAAA12C7450F,True,completed
+ORD-20260822-0513,2026-08-22T18:04:55,takeaway,Chicken Biryani x2|Chicken Tikka x2|Dal Makhani x2,2000.0,0.0,2100.0,upi,TXN12D41B10B198,True,completed
+ORD-20260822-0098,2026-08-22T18:05:04,takeaway,Veg Biryani x2|Chilli Paneer x3,1430.0,0.0,609.0,upi,,True,completed
+ORD-20260822-0630,2026-08-22T18:05:14,takeaway,Paneer Tikka x1|Chicken Tikka x1,720.0,47.82,705.79,cash,,True,completed
+ORD-20260822-0449,2026-08-22T18:06:00,delivery,Dal Makhani x1|Masala Papad x2|Jeera Rice x3|Veg Manchurian x2,1440.0,0.0,1512.0,aggregator,TXNA84BF28FED4B,True,completed
+ORD-20260822-0140,2026-08-22T18:11:27,takeaway,Paneer Tikka x3,1020.0,0.0,1071.0,cash,,True,completed
+ORD-20260822-0313,2026-08-22T18:12:26,takeaway,Mixed Raita x3|Chicken Biryani x1,720.0,128.44,934.5,upi,,True,completed
+ORD-20260822-0233,2026-08-22T18:13:42,takeaway,Gulab Jamun x2|Veg Biryani x2|Chicken Tikka x3,1920.0,0.0,2016.0,wallet,TXNE93D534693AA,True,completed
+ORD-20260822-0593,2026-08-22T18:14:18,delivery,Veg Manchurian x1,240.0,0.0,252.0,cash,,True,completed
+ORD-20260822-0246,2026-08-22T18:15:11,dine_in,Butter Naan x1|Masala Papad x2|Paneer Butter Masala x2,860.0,0.0,903.0,upi,,True,completed
+ORD-20260822-0144,2026-08-22T18:15:42,takeaway,Gulab Jamun x2,220.0,0.0,231.0,card,TXNBC6EF05DC978,True,completed
+ORD-20260822-0426,2026-08-22T18:16:27,dine_in,Chicken Biryani x1|Veg Biryani x1,640.0,0.0,672.0,card,TXNF19253AC9033,True,completed
+ORD-20260822-0134,2026-08-22T18:16:35,dine_in,Tandoori Roti x2|Cold Coffee x2|Masala Papad x1|Dal Makhani x1,710.0,0.0,745.5,upi,TXNBC579A5C6F2C,True,completed
+ORD-20260822-0173,2026-08-22T18:18:43,dine_in,Chilli Paneer x2|Paneer Butter Masala x2|Paneer Tikka x2|Paneer Butter Masala x2|Butter Naan x1,2600.0,0.0,2730.0,upi,TXNF555C97CA8C3,True,completed
+ORD-20260822-0331,2026-08-22T18:19:26,takeaway,Masala Chai x3|Gulab Jamun x2|Cold Coffee x1|Veg Biryani x1,770.0,70.56,734.41,card,TXN82D12C3AD7D5,True,completed
+ORD-20260822-0096,2026-08-22T18:20:05,takeaway,Mixed Raita x2|Butter Naan x1|Paneer Tikka x1,640.0,0.0,672.0,card,TXND2F7ED6CBA55,True,completed
+ORD-20260822-0193,2026-08-22T18:22:38,dine_in,Masala Papad x2,160.0,0.0,168.0,upi,,True,completed
+ORD-20260822-0195,2026-08-22T18:23:13,dine_in,Mixed Raita x2|Masala Papad x3,480.0,0.0,504.0,upi,,True,completed
+ORD-20260822-0268,2026-08-22T18:27:00,dine_in,Chicken Biryani x2|Jeera Rice x1|Jeera Rice x1|Tandoori Roti x2|Gulab Jamun x2,1370.0,131.85,1300.06,cash,,True,completed
+ORD-20260822-0439,2026-08-22T18:28:53,delivery,Gulab Jamun x1|Cold Coffee x3|Paneer Butter Masala x1,880.0,0.0,924.0,card,TXNE85DA5ED2841,True,completed
+ORD-20260822-0384,2026-08-22T18:29:15,takeaway,Paneer Tikka x2|Hakka Noodles x2,1120.0,0.0,1176.0,upi,TXN5E204A92B1F8,True,completed
+ORD-20260822-0389,2026-08-22T18:33:15,delivery,Paneer Butter Masala x1|Dal Makhani x3|Mixed Raita x1,1220.0,0.0,1281.0,card,TXN6CA9C18C77CD,True,completed
+ORD-20260822-0049,2026-08-22T18:37:26,dine_in,Masala Papad x1|Veg Biryani x3|Jeera Rice x3,1460.0,0.0,1533.0,card,TXNA1D6CEB641CB,True,completed
+ORD-20260822-0484,2026-08-22T18:37:30,takeaway,Chicken Tikka x3|Veg Biryani x2|Jeera Rice x2|Tandoori Roti x3,2165.0,0.0,2273.25,card,TXNA826F9F436F2,True,completed
+ORD-20260822-0293,2026-08-22T18:37:39,dine_in,Dal Makhani x1,260.0,0.0,273.0,upi,,True,completed
+ORD-20260822-0294,2026-08-22T18:38:53,takeaway,Jeera Rice x1,180.0,0.0,189.0,cash,,True,completed
+ORD-20260822-0431,2026-08-22T18:40:38,dine_in,Chicken Tikka x3|Hakka Noodles x2|Paneer Tikka x2|Paneer Tikka x2|Jeera Rice x3,3480.0,0.0,3654.0,wallet,TXN529FE38BA0E8,True,completed
+ORD-20260822-0611,2026-08-22T18:42:00,delivery,Butter Naan x3|Mixed Raita x3,540.0,0.0,567.0,card,TXN6818C607AAA3,True,completed
+ORD-20260822-0635,2026-08-22T18:42:17,dine_in,Gulab Jamun x2|Paneer Butter Masala x1|Paneer Butter Masala x3|Mixed Raita x2,1740.0,199.79,1617.22,card,TXN9F2AB7F72309,True,completed
+ORD-20260822-0428,2026-08-22T18:42:49,dine_in,Chicken Biryani x1|Dal Makhani x3|Butter Naan x1,1200.0,0.0,1260.0,upi,TXNABC52850D14E,True,completed
+ORD-20260822-0360,2026-08-22T18:43:21,delivery,Fresh Lime Soda x3|Butter Naan x3|Gulab Jamun x3|Masala Papad x3,1020.0,0.0,1071.0,aggregator,TXNAE0732F92613,True,completed
+ORD-20260822-0520,2026-08-22T18:43:22,takeaway,Masala Papad x2|Hakka Noodles x1|Jeera Rice x3,920.0,77.74,884.37,upi,,True,completed
+ORD-20260822-0343,2026-08-22T18:43:27,takeaway,Chilli Paneer x3|Masala Papad x2|Chilli Paneer x2|Masala Chai x2|Tandoori Roti x2,1760.0,0.0,1848.0,cash,,True,completed
+ORD-20260822-0429,2026-08-22T18:48:08,delivery,Veg Biryani x1,280.0,0.0,294.0,upi,TXN450D8355B912,True,completed
+ORD-20260822-0617,2026-08-22T18:49:51,dine_in,Chicken Tikka x3|Hakka Noodles x2|Paneer Butter Masala x1,1900.0,0.0,1995.0,card,TXN6740FAD1FDFA,True,completed
+ORD-20260822-0507,2026-08-22T18:51:41,dine_in,Chilli Paneer x2|Masala Papad x3|Gulab Jamun x3,1150.0,0.0,1207.5,cash,,True,completed
+ORD-20260822-0221,2026-08-22T18:52:35,delivery,Veg Biryani x2|Chicken Tikka x1|Veg Biryani x1|Chicken Tikka x3,2360.0,222.37,2244.51,upi,,True,completed
+ORD-20260822-0291,2026-08-22T18:52:35,dine_in,Paneer Tikka x3|Veg Manchurian x2|Chilli Paneer x3|Masala Chai x1|Chilli Paneer x3,3280.0,0.0,3444.0,cash,,True,completed
+ORD-20260822-0511,2026-08-22T18:53:13,takeaway,Gulab Jamun x3|Paneer Tikka x2|Cold Coffee x1|Jeera Rice x3|Chicken Tikka x3,2840.0,0.0,2982.0,cash,,True,completed
+ORD-20260822-0281,2026-08-22T18:53:56,delivery,Hakka Noodles x1|Dal Makhani x1|Chicken Tikka x3,1620.0,0.0,1701.0,aggregator,TXNE506EBDA6C2C,True,completed
+ORD-20260822-0089,2026-08-22T18:54:59,dine_in,Paneer Tikka x2|Tandoori Roti x2|Mixed Raita x1|Paneer Butter Masala x1|Tandoori Roti x2,1260.0,0.0,1323.0,cash,,True,completed
+ORD-20260822-0185,2026-08-22T18:59:03,delivery,Chilli Paneer x1,290.0,0.0,304.5,aggregator,TXN7AE022D93F6D,True,completed
+ORD-20260822-0270,2026-08-22T18:59:29,delivery,Fresh Lime Soda x1|Paneer Butter Masala x2|Chicken Biryani x1,1090.0,0.0,1144.5,upi,,True,completed
+ORD-20260822-0335,2026-08-22T18:59:33,dine_in,Masala Chai x2|Jeera Rice x1|Veg Manchurian x2|Paneer Butter Masala x2,1380.0,0.0,1449.0,upi,TXN6AD0B62B1B07,True,completed
+ORD-20260822-0608,2026-08-22T19:00:33,dine_in,Paneer Tikka x1|Veg Manchurian x2|Cold Coffee x1|Paneer Tikka x3,1990.0,0.0,2089.5,card,,True,completed
+ORD-20260822-0571,2026-08-22T19:01:41,delivery,Veg Biryani x3|Masala Chai x1|Tandoori Roti x3|Jeera Rice x3,1525.0,0.0,1601.25,upi,TXNE1825CB13367,True,completed
+ORD-20260822-0022,2026-08-22T19:01:44,delivery,Fresh Lime Soda x1,90.0,0.0,94.5,upi,,True,completed
+ORD-20260822-0111,2026-08-22T19:02:20,dine_in,Masala Papad x3|Paneer Butter Masala x3|Veg Biryani x2|Veg Biryani x3|Mixed Raita x2,2840.0,0.0,2982.0,cash,,True,completed
+ORD-20260822-0373,2026-08-22T19:04:15,delivery,Veg Biryani x2|Dal Makhani x3,1340.0,140.5,1259.48,cash,,True,completed
+ORD-20260822-0058,2026-08-22T19:06:26,delivery,Chicken Biryani x2|Dal Makhani x1,980.0,0.0,1029.0,aggregator,TXNACA1B687AD9F,True,completed
+ORD-20260822-0237,2026-08-22T19:07:38,dine_in,Chicken Tikka x2|Paneer Butter Masala x2,1400.0,0.0,1470.0,upi,TXN5CCE4208A077,True,completed
+ORD-20260822-0266,2026-08-22T19:10:02,delivery,Cold Coffee x2|Veg Manchurian x2,780.0,0.0,819.0,cash,,True,completed
+ORD-20260822-0365,2026-08-22T19:13:34,takeaway,Chicken Tikka x3|Hakka Noodles x2|Cold Coffee x2,1880.0,0.0,1974.0,cash,,True,completed
+ORD-20260822-0379,2026-08-22T19:14:14,delivery,Paneer Butter Masala x1|Gulab Jamun x2|Chilli Paneer x2,1120.0,0.0,1176.0,upi,,True,completed
+ORD-20260822-0194,2026-08-22T19:15:31,dine_in,Mixed Raita x2|Veg Biryani x3,1080.0,0.0,1134.0,upi,,True,completed
+ORD-20260822-0380,2026-08-22T19:16:05,takeaway,Butter Naan x3|Chilli Paneer x1|Hakka Noodles x1|Chilli Paneer x1,980.0,180.33,839.65,wallet,,True,completed
+ORD-20260822-0094,2026-08-22T19:18:13,takeaway,Jeera Rice x2|Chilli Paneer x1,650.0,0.0,682.5,upi,,True,completed
+ORD-20260822-0184,2026-08-22T19:18:24,delivery,Chilli Paneer x3|Fresh Lime Soda x3|Dal Makhani x2,1660.0,0.0,1743.0,aggregator,TXN932EBFA7A037,True,completed
+ORD-20260822-0460,2026-08-22T19:18:33,delivery,Gulab Jamun x2,220.0,0.0,231.0,upi,TXN369C742673F3,True,completed
+ORD-20260822-0027,2026-08-22T19:20:18,dine_in,Masala Papad x2,160.0,0.0,168.0,cash,,True,completed
+ORD-20260822-0458,2026-08-22T19:21:52,dine_in,Cold Coffee x1|Veg Biryani x2,710.0,0.0,745.5,upi,,True,completed
+ORD-20260822-0491,2026-08-22T19:22:46,dine_in,Tandoori Roti x3|Dal Makhani x2|Veg Biryani x2|Gulab Jamun x2,1405.0,0.0,1475.25,card,,True,completed
+ORD-20260822-0222,2026-08-22T19:22:58,delivery,Chicken Tikka x2|Tandoori Roti x3|Fresh Lime Soda x1|Veg Biryani x2|Jeera Rice x3,2055.0,127.71,2023.65,aggregator,,True,completed
+ORD-20260822-0556,2026-08-22T19:24:20,delivery,Masala Chai x1|Paneer Tikka x1|Chicken Biryani x3|Chicken Tikka x3,2600.0,0.0,2730.0,cash,,True,completed
+ORD-20260822-0434,2026-08-22T19:25:22,dine_in,Hakka Noodles x2|Chicken Biryani x3|Chicken Biryani x3,2600.0,0.0,2730.0,cash,,True,completed
+ORD-20260822-0421,2026-08-22T19:27:32,delivery,Chicken Tikka x1,380.0,0.0,399.0,cash,,True,completed
+ORD-20260822-0240,2026-08-22T19:28:29,dine_in,Masala Papad x3|Dal Makhani x3,1020.0,0.0,1071.0,cash,,True,completed
+ORD-20260822-0445,2026-08-22T19:29:02,takeaway,Veg Biryani x1|Dal Makhani x1|Chicken Tikka x3|Veg Manchurian x1,1920.0,318.87,1475.25,card,,True,completed
+ORD-20260822-0488,2026-08-22T19:29:49,dine_in,Chicken Biryani x1|Paneer Butter Masala x1|Paneer Tikka x1|Fresh Lime Soda x3,1290.0,0.0,1354.5,upi,TXN7BB63E591CF3,True,completed
+ORD-20260822-0037,2026-08-22T19:30:25,dine_in,Chicken Tikka x3,1140.0,0.0,1197.0,cash,,True,completed
+ORD-20260822-0030,2026-08-22T19:31:43,takeaway,Veg Biryani x2|Fresh Lime Soda x3|Fresh Lime Soda x1|Butter Naan x2,1040.0,0.0,1092.0,upi,,True,completed
+ORD-20260822-0407,2026-08-22T19:31:56,dine_in,Tandoori Roti x1|Mixed Raita x1|Dal Makhani x3|Mixed Raita x3|Cold Coffee x2,1595.0,0.0,1674.75,cash,,False,voided
+ORD-20260822-0357,2026-08-22T19:34:24,delivery,Cold Coffee x3|Gulab Jamun x1|Paneer Butter Masala x2|Dal Makhani x1,1460.0,0.0,1533.0,cash,,True,completed
+ORD-20260822-0018,2026-08-22T19:35:58,dine_in,Masala Chai x2,80.0,0.0,84.0,upi,,True,completed
+ORD-20260822-0595,2026-08-22T19:36:47,delivery,Hakka Noodles x1|Mixed Raita x2|Hakka Noodles x1,680.0,0.0,714.0,aggregator,TXN1C277D14E80B,True,completed
+ORD-20260822-0325,2026-08-22T19:38:07,delivery,Masala Papad x2|Chicken Tikka x1,540.0,0.0,567.0,aggregator,TXN6ABCB1F9C7FC,True,completed
+ORD-20260822-0543,2026-08-22T19:38:19,delivery,Fresh Lime Soda x2|Paneer Tikka x1,520.0,0.0,2023.65,aggregator,,True,completed
+ORD-20260822-0560,2026-08-22T19:38:57,delivery,Cold Coffee x3|Masala Papad x3|Chicken Tikka x3|Gulab Jamun x2,2050.0,0.0,2152.5,aggregator,TXND6335BF4B322,True,completed
+ORD-20260822-0034,2026-08-22T19:39:01,takeaway,Mixed Raita x1|Jeera Rice x3,660.0,0.0,693.0,wallet,,True,completed
+ORD-20260822-0576,2026-08-22T19:40:01,dine_in,Veg Manchurian x2,480.0,0.0,504.0,card,TXN2342BF104C47,True,completed
+ORD-20260822-0334,2026-08-22T19:40:25,delivery,Fresh Lime Soda x3|Dal Makhani x3|Jeera Rice x1|Dal Makhani x3,2010.0,200.42,1900.06,upi,TXNCF339B2A0000,True,completed
+ORD-20260822-0354,2026-08-22T19:41:13,dine_in,Jeera Rice x3,540.0,0.0,567.0,cash,,True,completed
+ORD-20260822-0269,2026-08-22T19:41:25,dine_in,Chilli Paneer x1|Hakka Noodles x2|Dal Makhani x2|Chilli Paneer x3|Mixed Raita x2,2360.0,0.0,2478.0,upi,TXN81B2012C3656,True,completed
+ORD-20260822-0364,2026-08-22T19:41:54,dine_in,Hakka Noodles x3|Paneer Butter Masala x3|Paneer Tikka x1,1960.0,0.0,609.0,upi,TXNFBF82FFB8296,True,completed
+ORD-20260822-0176,2026-08-22T19:43:04,takeaway,Dal Makhani x1|Veg Biryani x2|Fresh Lime Soda x3,1090.0,0.0,1144.5,upi,,True,completed
+ORD-20260822-0614,2026-08-22T19:44:31,dine_in,Paneer Butter Masala x2|Paneer Tikka x2,1320.0,0.0,1386.0,card,TXNFC8180347332,True,completed
+ORD-20260822-0538,2026-08-22T19:44:43,delivery,Chicken Tikka x2|Paneer Butter Masala x3|Veg Biryani x3|Hakka Noodles x2|Dal Makhani x3,3780.0,0.0,3969.0,wallet,TXNB604D9A90FE5,True,completed
+ORD-20260822-0069,2026-08-22T19:46:07,takeaway,Fresh Lime Soda x2|Chilli Paneer x2,760.0,0.0,798.0,cash,,True,completed
+ORD-20260822-0440,2026-08-22T19:47:00,takeaway,Mixed Raita x2|Veg Biryani x3|Fresh Lime Soda x2|Fresh Lime Soda x2,1440.0,0.0,1512.0,upi,TXNE5B798BCB618,True,completed
+ORD-20260822-0160,2026-08-22T19:47:54,dine_in,Gulab Jamun x3|Chicken Biryani x2|Masala Papad x3,1290.0,0.0,1354.5,upi,,True,completed
+ORD-20260822-0388,2026-08-22T19:48:07,dine_in,Veg Manchurian x3|Mixed Raita x3|Butter Naan x2,1200.0,0.0,1260.0,upi,,True,completed
+ORD-20260822-0124,2026-08-22T19:48:11,dine_in,Butter Naan x2|Masala Chai x2|Hakka Noodles x2|Veg Biryani x3,1480.0,0.0,1554.0,cash,,False,voided
+ORD-20260822-0280,2026-08-22T19:48:17,dine_in,Mixed Raita x2|Gulab Jamun x3|Fresh Lime Soda x1|Masala Chai x3,780.0,0.0,819.0,card,TXN3AE36932A372,True,completed
+ORD-20260822-0021,2026-08-22T19:48:19,delivery,Jeera Rice x1|Veg Manchurian x2|Mixed Raita x1,780.0,0.0,378.0,aggregator,,True,completed
+ORD-20260822-0526,2026-08-22T19:51:02,dine_in,Veg Manchurian x1|Jeera Rice x2|Mixed Raita x1|Hakka Noodles x1|Paneer Tikka x2,1620.0,259.67,1428.35,cash,,False,voided
+ORD-20260822-0615,2026-08-22T19:51:15,delivery,Paneer Butter Masala x1|Masala Papad x1,400.0,62.64,354.23,cash,,True,completed
+ORD-20260822-0531,2026-08-22T19:53:15,dine_in,Paneer Butter Masala x3|Paneer Butter Masala x2,1600.0,0.0,1680.0,card,TXN6DFC2D5F7482,True,completed
+ORD-20260822-0626,2026-08-22T19:53:50,dine_in,Dal Makhani x2|Masala Papad x3|Hakka Noodles x2|Masala Papad x2|Masala Chai x3,1480.0,0.0,1554.0,cash,,True,completed
+ORD-20260822-0135,2026-08-22T19:54:04,dine_in,Dal Makhani x2|Chicken Biryani x3|Masala Papad x2,1760.0,0.0,1848.0,wallet,TXN5D035206F5D1,True,completed
+ORD-20260822-0220,2026-08-22T19:54:13,delivery,Chicken Biryani x1,360.0,0.0,378.0,aggregator,,True,completed
+ORD-20260822-0352,2026-08-22T19:54:24,delivery,Cold Coffee x1,150.0,0.0,157.5,aggregator,TXN937DE064D058,True,completed
+ORD-20260822-0467,2026-08-22T19:55:29,takeaway,Veg Manchurian x3|Masala Papad x2,880.0,0.0,924.0,upi,TXN479A0864F4D4,True,completed
+ORD-20260822-0046,2026-08-22T19:55:33,dine_in,Hakka Noodles x3|Mixed Raita x2|Cold Coffee x1,1050.0,0.0,1102.5,card,TXN839C3B9F21AF,True,completed
+ORD-20260822-0329,2026-08-22T19:57:43,delivery,Masala Papad x1|Dal Makhani x3|Chicken Biryani x2|Paneer Tikka x3|Veg Biryani x2,3160.0,0.0,3318.0,upi,,True,completed
+ORD-20260822-0366,2026-08-22T19:58:47,dine_in,Gulab Jamun x1|Tandoori Roti x2,180.0,31.53,155.89,cash,,True,completed
+ORD-20260822-0264,2026-08-22T20:00:16,delivery,Masala Papad x1,80.0,0.0,84.0,aggregator,TXN6DD8F5FF49FA,True,voided
+ORD-20260822-0363,2026-08-22T20:02:09,delivery,Chicken Tikka x2|Gulab Jamun x2|Masala Papad x3|Chilli Paneer x2,1800.0,287.29,1588.35,aggregator,TXNE169A95B2C46,True,completed
+ORD-20260822-0253,2026-08-22T20:02:56,takeaway,Hakka Noodles x3|Butter Naan x1,720.0,0.0,756.0,cash,,True,completed
+ORD-20260822-0274,2026-08-22T20:11:50,takeaway,Masala Chai x1,40.0,0.0,42.0,cash,,True,completed
+ORD-20260822-0395,2026-08-22T20:12:43,dine_in,Tandoori Roti x3|Paneer Butter Masala x3|Cold Coffee x2|Chilli Paneer x1|Fresh Lime Soda x3,1925.0,0.0,2021.25,upi,,True,completed
+ORD-20260822-0404,2026-08-22T20:12:44,dine_in,Butter Naan x1|Fresh Lime Soda x3|Masala Papad x3|Jeera Rice x1,750.0,0.0,787.5,card,TXN18EF49BA17CF,True,completed
+ORD-20260822-0487,2026-08-22T20:15:05,delivery,Masala Chai x2|Hakka Noodles x3,740.0,109.87,661.64,aggregator,TXN9A228A4AEEA1,True,completed
+ORD-20260822-0008,2026-08-22T20:16:45,dine_in,Masala Chai x3|Masala Papad x1|Chicken Tikka x3|Mixed Raita x2,1580.0,0.0,1659.0,cash,,True,completed
+ORD-20260822-0029,2026-08-22T20:21:10,delivery,Cold Coffee x1,150.0,0.0,157.5,aggregator,TXNCB51B002352C,True,completed
+ORD-20260822-0075,2026-08-22T20:21:27,delivery,Paneer Tikka x2|Paneer Butter Masala x2|Gulab Jamun x2|Veg Manchurian x1|Gulab Jamun x1,1890.0,303.24,1666.1,aggregator,TXN4AE00C4741FF,True,completed
+ORD-20260822-0416,2026-08-22T20:23:36,delivery,Dal Makhani x2|Masala Papad x2,680.0,52.15,659.24,aggregator,TXN7FB00B96392F,True,completed
+ORD-20260822-0575,2026-08-22T20:23:49,delivery,Tandoori Roti x3|Veg Biryani x3|Chicken Tikka x1,1325.0,0.0,1391.25,aggregator,TXN9F60C6D17A31,True,completed
+ORD-20260822-0017,2026-08-22T20:24:01,dine_in,Dal Makhani x3|Chilli Paneer x1,1070.0,0.0,1123.5,card,,True,completed
+ORD-20260822-0035,2026-08-22T20:25:51,takeaway,Chilli Paneer x3,870.0,0.0,2089.5,card,,True,completed
+ORD-20260822-0527,2026-08-22T20:26:20,dine_in,Paneer Tikka x2|Butter Naan x1|Masala Papad x3,980.0,0.0,1029.0,upi,TXNACBD3452754C,True,completed
+ORD-20260822-0519,2026-08-22T20:27:57,delivery,Jeera Rice x1|Chicken Biryani x2|Chicken Tikka x3|Veg Manchurian x1,2280.0,115.5,2272.73,aggregator,TXND63298A5E70E,True,completed
+ORD-20260822-0585,2026-08-22T20:28:06,takeaway,Gulab Jamun x2|Chilli Paneer x3|Jeera Rice x1|Cold Coffee x2,1570.0,0.0,1648.5,cash,,True,completed
+ORD-20260822-0505,2026-08-22T20:34:12,dine_in,Chicken Biryani x2|Masala Papad x2|Tandoori Roti x1|Cold Coffee x2,1215.0,0.0,1275.75,cash,,True,completed
+ORD-20260822-0166,2026-08-22T20:35:34,dine_in,Cold Coffee x1|Fresh Lime Soda x1|Veg Manchurian x1,480.0,0.0,504.0,upi,TXN75115B08D628,True,completed
+ORD-20260822-0492,2026-08-22T20:35:58,dine_in,Cold Coffee x2|Chicken Tikka x1|Hakka Noodles x3|Mixed Raita x3|Jeera Rice x3,2240.0,0.0,2352.0,cash,,True,completed
+ORD-20260822-0415,2026-08-22T20:36:09,dine_in,Gulab Jamun x3,330.0,0.0,346.5,upi,,True,completed
+ORD-20260822-0082,2026-08-22T20:37:39,dine_in,Veg Biryani x1|Tandoori Roti x1,315.0,39.75,289.01,cash,,True,completed
+ORD-20260822-0016,2026-08-22T20:38:15,delivery,Chicken Tikka x3|Masala Chai x2|Chilli Paneer x2|Veg Manchurian x3,2520.0,0.0,2646.0,aggregator,TXN45E4C6445C64,True,completed
+ORD-20260822-0633,2026-08-22T20:38:35,dine_in,Cold Coffee x2|Masala Chai x1,340.0,0.0,357.0,cash,,True,completed
+ORD-20260822-0092,2026-08-22T20:40:19,dine_in,Fresh Lime Soda x2|Veg Biryani x3|Jeera Rice x3|Hakka Noodles x1|Chilli Paneer x1,2070.0,0.0,2173.5,cash,,True,completed
+ORD-20260822-0199,2026-08-22T20:40:37,delivery,Cold Coffee x3|Masala Chai x1,490.0,0.0,514.5,cash,,True,completed
+ORD-20260822-0206,2026-08-22T20:41:14,dine_in,Masala Chai x2|Jeera Rice x2,440.0,0.0,462.0,upi,TXN62652338350F,True,completed
+ORD-20260822-0201,2026-08-22T20:41:17,dine_in,Chicken Biryani x2|Chicken Biryani x2|Hakka Noodles x3|Veg Biryani x1,2380.0,0.0,2499.0,cash,,True,completed
+ORD-20260822-0090,2026-08-22T20:41:51,dine_in,Masala Papad x2|Veg Biryani x3|Chilli Paneer x3,1870.0,0.0,1963.5,upi,TXNBCD11EEADF70,True,completed
+ORD-20260822-0236,2026-08-22T20:42:43,dine_in,Fresh Lime Soda x3|Butter Naan x1|Veg Manchurian x2|Paneer Tikka x2,1490.0,0.0,1564.5,cash,,True,completed
+ORD-20260822-0323,2026-08-22T20:45:49,delivery,Veg Manchurian x3|Mixed Raita x3|Masala Papad x3,1320.0,214.67,1160.6,aggregator,TXNBA5743F6BC70,True,completed
+ORD-20260822-0341,2026-08-22T20:45:50,dine_in,Veg Biryani x2,560.0,32.14,554.25,cash,,True,completed
+ORD-20260822-0239,2026-08-22T20:49:52,delivery,Veg Biryani x1|Paneer Butter Masala x3|Masala Chai x3|Masala Papad x3,1600.0,249.54,1417.98,upi,,True,completed
+ORD-20260822-0377,2026-08-22T20:50:14,dine_in,Jeera Rice x3|Chicken Tikka x2|Hakka Noodles x1|Jeera Rice x1|Gulab Jamun x1,1810.0,0.0,1900.5,cash,,True,completed
+ORD-20260822-0545,2026-08-22T20:50:58,dine_in,Tandoori Roti x1|Chicken Tikka x1|Fresh Lime Soda x3|Hakka Noodles x2|Tandoori Roti x3,1230.0,92.69,1194.18,cash,,True,completed
+ORD-20260822-0602,2026-08-22T20:51:51,delivery,Paneer Butter Masala x1|Paneer Butter Masala x1,640.0,0.0,672.0,aggregator,TXNEBFAB6FDF4EF,True,completed
+ORD-20260822-0376,2026-08-22T20:53:46,dine_in,Chicken Biryani x1|Tandoori Roti x2|Tandoori Roti x3|Fresh Lime Soda x1,625.0,0.0,656.25,upi,,True,completed
+ORD-20260822-0464,2026-08-22T20:54:25,dine_in,Chicken Biryani x2|Masala Papad x3|Masala Chai x2|Masala Chai x3,1160.0,0.0,1218.0,cash,,True,completed
+ORD-20260822-0207,2026-08-22T20:54:47,delivery,Paneer Butter Masala x1|Veg Manchurian x1|Fresh Lime Soda x2|Butter Naan x3,920.0,0.0,966.0,aggregator,TXN32EE1137A70B,True,completed
+ORD-20260822-0271,2026-08-22T20:54:47,dine_in,Veg Manchurian x1|Masala Papad x2|Butter Naan x1|Gulab Jamun x2,680.0,0.0,714.0,upi,,True,completed
+ORD-20260822-0106,2026-08-22T20:57:06,dine_in,Tandoori Roti x2|Gulab Jamun x3|Dal Makhani x2|Dal Makhani x1,1180.0,0.0,1239.0,upi,,True,completed
+ORD-20260822-0009,2026-08-22T20:59:26,delivery,Dal Makhani x1|Chilli Paneer x3|Paneer Tikka x3,2150.0,0.0,2257.5,card,,True,completed
+ORD-20260822-0001,2026-08-22T20:59:34,takeaway,Mixed Raita x2|Gulab Jamun x2,460.0,0.0,483.0,upi,,True,completed
+ORD-20260822-0634,2026-08-22T20:59:38,dine_in,Chilli Paneer x2,580.0,0.0,609.0,upi,,True,completed
+ORD-20260822-0477,2026-08-22T21:01:03,dine_in,Veg Biryani x1,280.0,0.0,294.0,upi,,True,completed
+ORD-20260822-0257,2026-08-22T21:04:45,dine_in,Masala Chai x2|Dal Makhani x3|Chilli Paneer x1,1150.0,0.0,1207.5,cash,,True,completed
+ORD-20260822-0292,2026-08-22T21:04:45,delivery,Dal Makhani x3|Chicken Tikka x1|Fresh Lime Soda x1,1250.0,0.0,1312.5,cash,,True,completed
+ORD-20260822-0518,2026-08-22T21:05:35,takeaway,Paneer Butter Masala x3,960.0,0.0,1008.0,cash,,True,completed
+ORD-20260822-0288,2026-08-22T21:05:44,dine_in,Fresh Lime Soda x3|Butter Naan x3|Veg Manchurian x3,1170.0,0.0,1228.5,card,TXN0EABA6EC414C,True,completed
+ORD-20260822-0417,2026-08-22T21:07:25,takeaway,Chicken Tikka x3|Fresh Lime Soda x2|Mixed Raita x2|Fresh Lime Soda x3|Tandoori Roti x2,1900.0,0.0,1995.0,upi,,True,completed
+ORD-20260822-0260,2026-08-22T21:07:45,dine_in,Paneer Butter Masala x1|Tandoori Roti x1|Masala Chai x1,395.0,0.0,414.75,cash,,True,completed
+ORD-20260822-0162,2026-08-22T21:08:04,delivery,Masala Chai x2|Fresh Lime Soda x1|Dal Makhani x3|Chicken Biryani x1,1310.0,66.67,1305.5,aggregator,TXN596E358C4A97,True,completed
+ORD-20260822-0079,2026-08-22T21:09:37,dine_in,Butter Naan x3|Jeera Rice x2|Butter Naan x1,600.0,0.0,630.0,upi,TXNCA65C5571424,True,completed
+ORD-20260822-0378,2026-08-22T21:09:38,dine_in,Fresh Lime Soda x2|Chilli Paneer x1|Paneer Tikka x2|Paneer Butter Masala x1,1470.0,0.0,1543.5,upi,,True,completed
+ORD-20260822-0544,2026-08-22T21:09:52,takeaway,Jeera Rice x3|Gulab Jamun x2|Cold Coffee x1|Veg Manchurian x3,1630.0,0.0,1711.5,upi,,True,completed
+ORD-20260822-0387,2026-08-22T21:10:36,dine_in,Chicken Biryani x3|Veg Manchurian x3|Dal Makhani x1|Hakka Noodles x2|Paneer Tikka x1,2840.0,0.0,2982.0,cash,,True,completed
+ORD-20260822-0219,2026-08-22T21:11:23,dine_in,Chilli Paneer x2,580.0,0.0,609.0,upi,TXN2827BCE20AE5,True,completed
+ORD-20260822-0200,2026-08-22T21:11:27,dine_in,Dal Makhani x2,520.0,0.0,546.0,cash,,True,completed
+ORD-20260822-0572,2026-08-22T21:11:29,dine_in,Mixed Raita x3|Masala Papad x3|Paneer Butter Masala x2,1240.0,0.0,1302.0,upi,TXN2850285C4B25,True,completed
+ORD-20260822-0474,2026-08-22T21:12:18,dine_in,Butter Naan x3,180.0,0.0,189.0,upi,TXN0D27EE7C0F12,True,completed
+ORD-20260822-0344,2026-08-22T21:14:47,dine_in,Fresh Lime Soda x2|Chilli Paneer x2,760.0,0.0,798.0,card,TXN88B3DC6E3F5C,True,completed
+ORD-20260822-0539,2026-08-22T21:16:36,delivery,Fresh Lime Soda x2|Cold Coffee x3|Paneer Butter Masala x2|Butter Naan x3|Hakka Noodles x3,2110.0,0.0,2215.5,aggregator,TXNCFB0A4399C16,True,completed
+ORD-20260822-0254,2026-08-22T21:17:24,takeaway,Masala Chai x2|Hakka Noodles x3|Veg Manchurian x1,980.0,0.0,1029.0,upi,,True,completed
+ORD-20260822-0225,2026-08-22T21:18:19,dine_in,Chicken Biryani x1|Paneer Butter Masala x1|Mixed Raita x1|Gulab Jamun x3|Veg Manchurian x3,1850.0,0.0,1942.5,cash,,True,completed
+ORD-20260822-0639,2026-08-22T21:18:24,delivery,Tandoori Roti x1|Paneer Butter Masala x2,675.0,0.0,708.75,aggregator,TXN4785AA5EA9FB,True,completed
+ORD-20260822-0172,2026-08-22T21:19:05,dine_in,Hakka Noodles x2|Tandoori Roti x2|Chicken Tikka x2,1270.0,0.0,1333.5,cash,,True,completed
+ORD-20260822-0579,2026-08-22T21:19:21,takeaway,Veg Biryani x3,840.0,144.5,730.28,upi,TXN3834459D77B7,True,completed
+ORD-20260822-0578,2026-08-22T21:19:24,delivery,Paneer Butter Masala x2,640.0,0.0,672.0,aggregator,TXN3613B31A46A1,True,completed
+ORD-20260822-0420,2026-08-22T21:23:44,dine_in,Tandoori Roti x3|Chicken Tikka x1,485.0,0.0,714.0,upi,,True,completed
+ORD-20260822-0247,2026-08-22T21:28:48,dine_in,Masala Chai x2|Jeera Rice x3|Veg Manchurian x1|Jeera Rice x3|Fresh Lime Soda x3,1670.0,0.0,1753.5,cash,,True,completed
+ORD-20260822-0535,2026-08-22T21:29:00,takeaway,Paneer Butter Masala x3,960.0,0.0,1008.0,upi,TXN679C8DB12CD4,True,completed
+ORD-20260822-0349,2026-08-22T21:29:07,dine_in,Hakka Noodles x1|Dal Makhani x2|Hakka Noodles x3|Butter Naan x2,1520.0,0.0,1596.0,upi,TXN4435A2D406C3,True,completed
+ORD-20260822-0248,2026-08-22T21:29:28,dine_in,Veg Manchurian x2|Chicken Tikka x2|Jeera Rice x2|Chilli Paneer x2|Masala Papad x1,2260.0,0.0,2373.0,cash,,True,completed
+ORD-20260822-0256,2026-08-22T21:31:43,dine_in,Gulab Jamun x2,220.0,0.0,231.0,cash,,True,completed
+ORD-20260822-0517,2026-08-22T21:33:21,delivery,Mixed Raita x3|Masala Papad x1|Masala Chai x1|Mixed Raita x1,600.0,74.16,304.5,aggregator,,True,completed
+ORD-20260822-0413,2026-08-22T21:33:56,takeaway,Cold Coffee x3|Veg Manchurian x3|Veg Manchurian x2|Chicken Tikka x1,2030.0,0.0,2131.5,upi,,True,completed
+ORD-20260822-0235,2026-08-22T21:37:22,dine_in,Chicken Tikka x3,1140.0,0.0,1197.0,cash,,True,completed
+ORD-20260822-0273,2026-08-22T21:39:06,delivery,Mixed Raita x3|Paneer Tikka x2,1040.0,0.0,1092.0,aggregator,TXNA3F8325A036F,True,completed
+ORD-20260822-0278,2026-08-22T21:41:00,dine_in,Chicken Biryani x2|Cold Coffee x3,1170.0,232.3,984.59,card,TXN716A3AD3E714,True,completed
+ORD-20260822-0601,2026-08-22T21:41:16,dine_in,Tandoori Roti x2,70.0,12.77,60.09,card,TXNB2D635B26D85,True,completed
+ORD-20260822-0552,2026-08-22T21:43:25,dine_in,Mixed Raita x2|Tandoori Roti x1|Tandoori Roti x3|Jeera Rice x3,920.0,0.0,966.0,upi,,True,completed
+ORD-20260822-0629,2026-08-22T21:44:01,takeaway,Mixed Raita x3|Dal Makhani x1,620.0,108.93,536.62,cash,,True,completed
+ORD-20260822-0559,2026-08-22T21:44:39,dine_in,Veg Biryani x2|Butter Naan x1|Butter Naan x2,740.0,0.0,777.0,card,TXNAD8E058E184F,True,completed
+ORD-20260822-0223,2026-08-22T21:45:28,takeaway,Veg Biryani x1|Chicken Tikka x3|Fresh Lime Soda x1|Veg Biryani x1,1790.0,0.0,1879.5,cash,,True,completed
+ORD-20260822-0039,2026-08-22T21:46:34,dine_in,Jeera Rice x3|Chicken Biryani x2|Chilli Paneer x2,1840.0,0.0,1932.0,wallet,TXN6F4E64806AAD,True,completed
+ORD-20260822-0238,2026-08-22T21:48:18,delivery,Mixed Raita x2|Masala Papad x3|Tandoori Roti x2,550.0,0.0,577.5,aggregator,TXNE2B3FCB8D24B,True,completed
+ORD-20260822-0463,2026-08-22T21:48:43,dine_in,Chicken Tikka x2|Veg Manchurian x3|Paneer Butter Masala x1|Gulab Jamun x1,1910.0,0.0,2005.5,card,TXNA233E8B0A0EE,True,completed
+ORD-20260822-0625,2026-08-22T21:49:31,dine_in,Dal Makhani x1|Tandoori Roti x2|Paneer Tikka x2|Mixed Raita x2|Mixed Raita x1,1370.0,109.23,1323.81,cash,,True,completed
+ORD-20260822-0514,2026-08-22T21:50:31,takeaway,Jeera Rice x1|Butter Naan x2,300.0,0.0,315.0,upi,,True,completed
+ORD-20260822-0259,2026-08-22T21:50:42,dine_in,Veg Manchurian x2|Masala Papad x2|Chicken Biryani x3,1720.0,0.0,1806.0,cash,,True,completed
+ORD-20260822-0496,2026-08-22T21:55:08,dine_in,Chicken Biryani x3,1080.0,0.0,1134.0,card,TXN43405B03FA8E,True,completed
+ORD-20260822-0564,2026-08-22T21:56:51,takeaway,Dal Makhani x1,260.0,24.88,246.88,cash,,True,completed
+ORD-20260822-0028,2026-08-22T21:57:34,takeaway,Dal Makhani x2|Dal Makhani x1|Masala Chai x2,860.0,0.0,903.0,cash,,True,completed
+ORD-20260822-0613,2026-08-22T22:00:23,delivery,Paneer Tikka x3|Gulab Jamun x3|Jeera Rice x2|Masala Papad x3,1950.0,0.0,2047.5,aggregator,TXN9782A2A25E98,True,completed
+ORD-20260822-0469,2026-08-22T22:00:26,dine_in,Paneer Butter Masala x2|Butter Naan x1|Butter Naan x1,760.0,0.0,798.0,cash,,True,completed
+ORD-20260822-0568,2026-08-22T22:02:13,delivery,Veg Manchurian x3|Chilli Paneer x1,1010.0,0.0,1060.5,aggregator,TXNFE034BADC46B,True,completed
+ORD-20260822-0211,2026-08-22T22:06:49,dine_in,Paneer Tikka x2|Jeera Rice x3|Butter Naan x1|Paneer Tikka x2|Paneer Butter Masala x3,2920.0,0.0,3066.0,card,TXN17EB07F897DC,True,completed
+ORD-20260822-0554,2026-08-22T22:08:43,takeaway,Fresh Lime Soda x2|Chicken Biryani x2|Mixed Raita x1|Chicken Biryani x2|Paneer Tikka x2,2420.0,176.05,2356.15,upi,,True,cancelled
+ORD-20260822-0375,2026-08-22T22:09:33,dine_in,Veg Manchurian x3|Jeera Rice x2|Mixed Raita x2,1320.0,0.0,1386.0,card,TXNBF23CF39F7A7,True,completed
+ORD-20260822-0061,2026-08-22T22:10:40,dine_in,Paneer Butter Masala x3|Paneer Butter Masala x1|Mixed Raita x1,1400.0,0.0,1470.0,upi,,True,completed
+ORD-20260822-0485,2026-08-22T22:15:44,dine_in,Masala Chai x2|Fresh Lime Soda x3|Veg Manchurian x1|Butter Naan x1,650.0,0.0,682.5,cash,,True,completed
+ORD-20260822-0161,2026-08-22T22:18:45,delivery,Hakka Noodles x3,660.0,0.0,693.0,aggregator,TXNA692F39F0C66,True,completed
+ORD-20260822-0052,2026-08-22T22:19:07,delivery,Masala Papad x2|Masala Chai x2|Jeera Rice x3|Chicken Tikka x3,1920.0,182.76,1824.1,cash,,True,completed
+ORD-20260822-0482,2026-08-22T22:21:06,delivery,Gulab Jamun x2|Chilli Paneer x1,510.0,0.0,535.5,cash,,True,completed
+ORD-20260822-0198,2026-08-22T22:21:49,delivery,Gulab Jamun x2|Cold Coffee x2|Chilli Paneer x2,1100.0,0.0,1155.0,aggregator,,True,completed
+ORD-20260822-0540,2026-08-22T22:23:01,takeaway,Paneer Butter Masala x1|Chilli Paneer x3|Paneer Tikka x2,1870.0,0.0,1963.5,upi,,True,completed
+ORD-20260822-0340,2026-08-22T22:23:39,delivery,Hakka Noodles x1|Masala Papad x3,460.0,42.54,438.33,cash,,True,completed
+ORD-20260822-0180,2026-08-22T22:23:40,dine_in,Cold Coffee x1|Tandoori Roti x1|Chicken Biryani x1|Chicken Biryani x3,1625.0,0.0,1706.25,upi,,True,completed
+ORD-20260822-0580,2026-08-22T22:25:08,dine_in,Cold Coffee x2|Masala Papad x1|Tandoori Roti x1,415.0,0.0,435.75,cash,,True,completed
+ORD-20260822-0412,2026-08-22T22:26:58,dine_in,Masala Chai x2,80.0,14.26,69.03,upi,,True,completed
+ORD-20260822-0525,2026-08-22T22:27:44,dine_in,Jeera Rice x3,540.0,0.0,567.0,cash,,True,completed
+ORD-20260822-0350,2026-08-22T22:30:07,takeaway,Dal Makhani x2|Gulab Jamun x2|Tandoori Roti x3|Hakka Noodles x2|Chicken Biryani x2,2005.0,0.0,2105.25,cash,,True,completed
+ORD-20260822-0005,2026-08-22T22:31:45,takeaway,Hakka Noodles x2,440.0,0.0,462.0,upi,,True,completed
+ORD-20260822-0031,2026-08-22T22:33:16,dine_in,Gulab Jamun x3|Masala Chai x1,370.0,0.0,388.5,upi,TXNCE2BE4279E78,True,completed
+ORD-20260822-0336,2026-08-22T22:34:07,delivery,Paneer Tikka x3|Mixed Raita x3,1380.0,266.75,1168.91,aggregator,TXNDE9BAB89F0A6,True,completed
+ORD-20260822-0138,2026-08-22T22:34:42,delivery,Fresh Lime Soda x3,270.0,0.0,283.5,cash,,True,completed
+ORD-20260822-0405,2026-08-22T22:34:48,takeaway,Cold Coffee x1|Veg Manchurian x3|Chicken Tikka x2|Fresh Lime Soda x1|Paneer Tikka x1,2060.0,0.0,2163.0,cash,,True,completed
+ORD-20260822-0594,2026-08-22T22:35:14,dine_in,Paneer Butter Masala x3|Fresh Lime Soda x2,1140.0,159.11,1029.93,cash,,True,completed
+ORD-20260822-0006,2026-08-22T22:35:51,takeaway,Veg Biryani x1,280.0,0.0,294.0,cash,,True,completed
+ORD-20260822-0592,2026-08-22T22:36:32,delivery,Hakka Noodles x1|Mixed Raita x1|Mixed Raita x3|Hakka Noodles x1,920.0,0.0,966.0,aggregator,TXN2BD714A5E0A8,True,completed
+ORD-20260822-0212,2026-08-22T22:36:38,dine_in,Paneer Tikka x2,680.0,0.0,714.0,upi,TXN151400DEC351,True,completed
+ORD-20260822-0444,2026-08-22T22:37:17,dine_in,Cold Coffee x3|Veg Manchurian x3|Hakka Noodles x3,1830.0,337.63,1566.99,card,TXN70AC524DFB65,True,completed
+ORD-20260822-0427,2026-08-22T22:40:05,dine_in,Chicken Biryani x3|Chicken Biryani x2|Gulab Jamun x1,1910.0,194.77,1800.99,upi,TXNA5B9B505B254,True,completed
+ORD-20260822-0470,2026-08-22T22:41:08,dine_in,Jeera Rice x1,180.0,22.66,165.21,upi,,False,cancelled
+ORD-20260822-0103,2026-08-22T22:41:12,dine_in,Fresh Lime Soda x1|Dal Makhani x1|Veg Biryani x2|Chicken Tikka x2,1670.0,0.0,1753.5,cash,,True,completed
+ORD-20260822-0108,2026-08-22T22:41:56,dine_in,Mixed Raita x2,240.0,26.42,224.26,cash,,True,completed
+ORD-20260822-0618,2026-08-22T22:42:46,dine_in,Cold Coffee x3|Jeera Rice x1|Chilli Paneer x1|Gulab Jamun x1|Hakka Noodles x1,1250.0,0.0,1312.5,upi,,True,completed
+ORD-20260822-0156,2026-08-22T22:45:24,dine_in,Mixed Raita x1,120.0,0.0,126.0,upi,,True,completed
+ORD-20260822-0553,2026-08-22T22:45:32,delivery,Chilli Paneer x2|Hakka Noodles x2|Dal Makhani x2|Cold Coffee x3|Chicken Tikka x1,2370.0,0.0,2488.5,upi,,True,completed
+ORD-20260822-0401,2026-08-22T22:47:53,dine_in,Paneer Tikka x2|Paneer Butter Masala x2|Dal Makhani x1|Dal Makhani x3|Cold Coffee x3,2810.0,368.91,2563.14,upi,TXN76D8444E01D2,True,completed
+ORD-20260822-0133,2026-08-22T22:48:08,dine_in,Fresh Lime Soda x1|Masala Papad x1|Masala Chai x2|Veg Biryani x1|Mixed Raita x3,890.0,0.0,934.5,upi,TXNF6F46D48BEDB,True,completed
+ORD-20260822-0099,2026-08-22T22:48:26,delivery,Masala Papad x3|Jeera Rice x1|Paneer Tikka x3|Veg Manchurian x2,1920.0,0.0,2016.0,card,,True,completed
+ORD-20260822-0328,2026-08-22T22:49:07,delivery,Veg Manchurian x1|Paneer Tikka x3,1260.0,0.0,1323.0,aggregator,,True,completed
+ORD-20260822-0251,2026-08-22T22:51:47,dine_in,Veg Manchurian x3,720.0,0.0,756.0,cash,,True,completed
+ORD-20260822-0368,2026-08-22T22:52:46,dine_in,Mixed Raita x3|Veg Manchurian x1|Veg Manchurian x3,1320.0,243.46,1130.37,upi,,True,completed
+ORD-20260822-0224,2026-08-22T22:53:39,takeaway,Butter Naan x2|Butter Naan x2|Paneer Tikka x2|Chicken Biryani x3|Veg Biryani x2,2560.0,0.0,2688.0,upi,TXN6D0A447A59F0,True,completed
+ORD-20260822-0628,2026-08-22T22:54:41,dine_in,Chicken Biryani x3,1080.0,0.0,1134.0,card,TXN7E7404F31873,True,completed
+ORD-20260822-0087,2026-08-22T22:54:57,dine_in,Masala Papad x3|Veg Biryani x1|Fresh Lime Soda x1,610.0,44.81,593.45,cash,,True,completed
+ORD-20260822-0508,2026-08-22T22:55:14,delivery,Masala Papad x3|Hakka Noodles x1|Paneer Butter Masala x3|Butter Naan x3,1600.0,0.0,1680.0,aggregator,TXN9DB673C62BFB,True,completed
+ORD-20260822-0338,2026-08-22T22:55:54,dine_in,Dal Makhani x3|Gulab Jamun x3|Chicken Biryani x3,2190.0,0.0,2299.5,cash,,True,completed
+ORD-20260822-0032,2026-08-22T22:59:22,takeaway,Butter Naan x2|Fresh Lime Soda x3|Hakka Noodles x2,830.0,0.0,2563.14,upi,,True,completed
+ORD-20260822-0213,2026-08-22T22:59:31,delivery,Chilli Paneer x1,290.0,0.0,304.5,aggregator,,True,completed
+ORD-20260822-0627,2026-08-22T23:00:22,dine_in,Dal Makhani x2,520.0,0.0,546.0,upi,,True,completed
+ORD-20260822-0425,2026-08-22T23:00:53,takeaway,Cold Coffee x1|Gulab Jamun x1|Paneer Butter Masala x1|Mixed Raita x3|Paneer Butter Masala x2,1580.0,0.0,1659.0,cash,,True,completed
+ORD-20260822-0062,2026-08-22T23:01:30,dine_in,Veg Biryani x2,560.0,0.0,588.0,card,TXN0759389A5BAE,True,completed
+ORD-20260822-0605,2026-08-22T23:01:42,delivery,Veg Manchurian x2|Veg Biryani x3|Chicken Biryani x2,2040.0,0.0,2142.0,aggregator,TXN0E2B645F2E06,True,completed
+ORD-20260822-0170,2026-08-22T23:02:29,delivery,Dal Makhani x1|Hakka Noodles x3|Mixed Raita x2|Fresh Lime Soda x1|Masala Chai x2,1330.0,0.0,1396.5,aggregator,TXNFBB4DB72747C,True,completed
+ORD-20260822-0045,2026-08-22T23:04:10,delivery,Masala Papad x2|Paneer Butter Masala x2|Paneer Tikka x2|Veg Manchurian x2,1960.0,0.0,2058.0,aggregator,TXN9EF1A3121E0A,True,completed
+ORD-20260822-0461,2026-08-22T23:05:10,delivery,Paneer Tikka x1|Chilli Paneer x1,630.0,0.0,661.5,aggregator,TXN8F68AF658331,True,completed
+ORD-20260822-0083,2026-08-22T23:05:14,delivery,Fresh Lime Soda x1|Paneer Tikka x1|Mixed Raita x3|Paneer Butter Masala x3,1750.0,0.0,1837.5,aggregator,TXND7C15FD931F5,True,completed
+ORD-20260822-0456,2026-08-22T23:05:25,dine_in,Masala Papad x1,80.0,0.0,84.0,cash,,True,completed
+ORD-20260822-0436,2026-08-22T23:06:16,dine_in,Veg Biryani x1,280.0,0.0,294.0,wallet,TXN5399E65FE089,True,completed
+ORD-20260822-0230,2026-08-22T23:06:25,delivery,Veg Manchurian x3|Chicken Biryani x3|Butter Naan x1|Masala Chai x3,1980.0,0.0,2079.0,aggregator,TXNB9720EBDE8A5,True,completed
+ORD-20260822-0125,2026-08-22T23:07:10,dine_in,Paneer Butter Masala x1|Mixed Raita x2|Paneer Butter Masala x1|Chilli Paneer x2,1460.0,0.0,1533.0,cash,,True,completed
+ORD-20260822-0542,2026-08-22T23:07:26,dine_in,Jeera Rice x1|Masala Chai x2,260.0,0.0,273.0,card,TXNF0F086B67F18,True,completed
+ORD-20260822-0181,2026-08-22T23:09:22,dine_in,Paneer Tikka x3|Masala Chai x2|Paneer Butter Masala x1,1420.0,0.0,1491.0,cash,,True,completed
+ORD-20260822-0359,2026-08-22T23:10:24,delivery,Cold Coffee x3|Paneer Tikka x1|Cold Coffee x2|Chilli Paneer x3|Hakka Noodles x3,2620.0,338.69,2395.38,aggregator,TXN46F1D118D0A7,True,completed
+ORD-20260822-0155,2026-08-22T23:10:55,dine_in,Cold Coffee x2|Chilli Paneer x2|Masala Chai x2|Butter Naan x1|Veg Manchurian x3,1740.0,125.77,1694.94,upi,,True,completed
+ORD-20260822-0570,2026-08-22T23:13:43,takeaway,Fresh Lime Soda x1|Cold Coffee x3,540.0,0.0,567.0,upi,TXNE078CEB76D72,True,completed
+ORD-20260822-0632,2026-08-22T23:14:57,takeaway,Chicken Tikka x1|Hakka Noodles x3|Jeera Rice x3|Veg Biryani x3,2420.0,0.0,2541.0,upi,,True,completed
+ORD-20260822-0048,2026-08-22T23:17:24,takeaway,Chicken Tikka x2|Mixed Raita x3|Paneer Butter Masala x2,1760.0,0.0,1848.0,card,TXNA020A0B2EDF1,True,completed
+ORD-20260822-0446,2026-08-22T23:17:36,dine_in,Jeera Rice x1|Veg Biryani x3|Dal Makhani x2|Masala Papad x2,1700.0,0.0,1785.0,cash,,True,completed
+ORD-20260822-0158,2026-08-22T23:18:17,dine_in,Veg Biryani x1|Chicken Tikka x2,1040.0,0.0,1092.0,card,TXN1FAD098BF410,True,completed
+ORD-20260822-0504,2026-08-22T23:18:23,dine_in,Chicken Biryani x3|Jeera Rice x2,1440.0,0.0,1512.0,cash,,True,completed
+ORD-20260822-0486,2026-08-22T23:21:01,delivery,Dal Makhani x1|Jeera Rice x1|Masala Chai x3|Veg Manchurian x2|Veg Biryani x1,1320.0,0.0,1386.0,aggregator,TXNC9848EF1078B,True,completed
+ORD-20260822-0229,2026-08-22T23:22:04,dine_in,Fresh Lime Soda x1|Gulab Jamun x2|Veg Biryani x1,590.0,0.0,619.5,cash,,True,completed
+ORD-20260822-0374,2026-08-22T23:24:17,dine_in,Masala Papad x2|Cold Coffee x3|Veg Biryani x1|Veg Biryani x3|Jeera Rice x3,2270.0,0.0,2383.5,upi,,True,completed
+ORD-20260822-0131,2026-08-22T23:27:41,delivery,Hakka Noodles x2|Fresh Lime Soda x2|Gulab Jamun x1|Cold Coffee x2,1030.0,0.0,1081.5,cash,,True,completed
+ORD-20260822-0337,2026-08-22T23:28:15,takeaway,Masala Chai x2|Jeera Rice x3|Tandoori Roti x3|Butter Naan x1,785.0,0.0,824.25,cash,,False,cancelled
+ORD-20260822-0110,2026-08-22T23:29:09,takeaway,Mixed Raita x3|Fresh Lime Soda x3|Chilli Paneer x3,1500.0,0.0,1575.0,upi,,True,completed
+ORD-20260822-0468,2026-08-22T23:30:24,dine_in,Fresh Lime Soda x1|Tandoori Roti x3|Cold Coffee x2|Tandoori Roti x1,530.0,0.0,556.5,upi,,True,completed
+ORD-20260822-0430,2026-08-22T23:30:57,dine_in,Hakka Noodles x1|Chilli Paneer x2,800.0,0.0,840.0,upi,TXN8CEBF3DBBAF9,True,completed
+ORD-20260822-0637,2026-08-22T23:33:38,dine_in,Gulab Jamun x1|Hakka Noodles x3,770.0,0.0,808.5,cash,,True,completed
+ORD-20260822-0369,2026-08-22T23:33:39,dine_in,Chicken Tikka x1|Fresh Lime Soda x2,560.0,0.0,588.0,upi,,True,completed
+ORD-20260822-0197,2026-08-22T23:35:46,dine_in,Paneer Tikka x2|Butter Naan x2,800.0,0.0,840.0,upi,TXNAA7D3B774D43,True,completed
+ORD-20260822-0391,2026-08-22T23:36:14,dine_in,Jeera Rice x2|Cold Coffee x1|Tandoori Roti x3|Masala Chai x1|Tandoori Roti x1,690.0,0.0,724.5,cash,,True,completed
+ORD-20260822-0390,2026-08-22T23:38:26,dine_in,Dal Makhani x2|Chilli Paneer x3,1390.0,0.0,1459.5,cash,,True,completed
+ORD-20260822-0566,2026-08-22T23:39:42,dine_in,Cold Coffee x2|Chilli Paneer x1|Masala Chai x1|Hakka Noodles x2,1070.0,0.0,1123.5,card,TXND627334A7EAB,True,completed
+ORD-20260822-0104,2026-08-22T23:39:51,dine_in,Veg Manchurian x2|Chilli Paneer x3|Paneer Butter Masala x2|Cold Coffee x3|Masala Chai x2,2520.0,0.0,2646.0,upi,,True,completed
+ORD-20260822-0036,2026-08-22T23:40:04,dine_in,Chicken Biryani x2|Masala Papad x3|Mixed Raita x2|Cold Coffee x1|Butter Naan x1,1410.0,0.0,1480.5,card,TXN38F878C39173,True,completed
+ORD-20260822-0330,2026-08-22T23:40:14,delivery,Veg Biryani x1|Paneer Butter Masala x1|Gulab Jamun x2|Mixed Raita x2,1060.0,0.0,1113.0,cash,,True,completed
+ORD-20260822-0255,2026-08-22T23:40:56,takeaway,Fresh Lime Soda x3|Butter Naan x2|Jeera Rice x1|Paneer Butter Masala x3,1530.0,0.0,1606.5,wallet,TXN0D8AB48379D9,True,completed
+ORD-20260822-0547,2026-08-22T23:41:37,takeaway,Paneer Tikka x3|Veg Manchurian x3|Chicken Biryani x2|Cold Coffee x1|Chicken Tikka x1,2990.0,0.0,3139.5,upi,,True,completed
+ORD-20260822-0622,2026-08-22T23:42:09,takeaway,Mixed Raita x3,360.0,0.0,378.0,cash,,True,completed
+ORD-20260822-0055,2026-08-22T23:44:28,delivery,Butter Naan x2|Veg Manchurian x1|Paneer Butter Masala x1|Veg Biryani x1|Gulab Jamun x1,1070.0,0.0,1123.5,cash,,True,completed
+ORD-20260822-0563,2026-08-22T23:45:35,dine_in,Masala Chai x1|Masala Papad x2,200.0,0.0,210.0,cash,,True,completed
+ORD-20260822-0573,2026-08-22T23:49:55,dine_in,Hakka Noodles x3|Chicken Tikka x2|Chicken Tikka x2,2180.0,0.0,2289.0,cash,,True,completed
+ORD-20260822-0080,2026-08-22T23:50:20,delivery,Tandoori Roti x2|Hakka Noodles x2|Mixed Raita x1|Fresh Lime Soda x1,720.0,0.0,756.0,aggregator,TXNFCF989AFE5FD,True,completed
+ORD-20260822-0392,2026-08-22T23:50:28,delivery,Hakka Noodles x3|Butter Naan x3|Hakka Noodles x1|Butter Naan x1,1120.0,0.0,1176.0,aggregator,TXNABA781C767A6,True,completed
+ORD-20260822-0327,2026-08-22T23:50:32,takeaway,Dal Makhani x3|Chilli Paneer x2,1360.0,106.49,1316.19,card,TXN7303902470E4,True,completed
+ORD-20260822-0382,2026-08-22T23:51:53,dine_in,Mixed Raita x2|Masala Chai x2|Paneer Butter Masala x2|Dal Makhani x3|Chicken Biryani x3,2820.0,0.0,2961.0,card,TXN23817A49C249,True,completed
+ORD-20260822-0295,2026-08-22T23:53:32,delivery,Gulab Jamun x2|Hakka Noodles x1|Butter Naan x1|Paneer Butter Masala x2,1140.0,0.0,1197.0,upi,,True,completed
+ORD-20260822-0003,2026-08-22T23:54:20,delivery,Cold Coffee x3|Masala Papad x1|Chilli Paneer x1|Hakka Noodles x3|Dal Makhani x1,1740.0,0.0,1827.0,aggregator,TXN3262C798A28F,True,completed
+ORD-20260822-0638,2026-08-22T23:55:52,dine_in,Chicken Tikka x3|Cold Coffee x3|Veg Manchurian x3,2310.0,0.0,2425.5,cash,,True,completed
+ORD-20260822-0132,2026-08-22T23:57:12,dine_in,Veg Biryani x3,840.0,0.0,882.0,upi,TXNC0FC4DC8C149,True,completed
+ORD-20260822-0466,2026-08-22T23:57:40,dine_in,Veg Manchurian x3|Tandoori Roti x2,790.0,0.0,829.5,cash,,True,completed
+ORD-20260822-0471,2026-08-22T23:58:11,dine_in,Tandoori Roti x3|Mixed Raita x1|Chicken Tikka x1|Veg Biryani x2,1165.0,0.0,1223.25,card,TXN3606BF2DAE8B,True,completed
+ORD-20260822-0086,2026-08-22T23:58:12,takeaway,Veg Biryani x2|Butter Naan x1,620.0,0.0,651.0,cash,,True,completed
+ORD-20260822-0119,2026-08-22T23:58:35,dine_in,Paneer Tikka x3|Chicken Tikka x1|Cold Coffee x1|Mixed Raita x1,1670.0,0.0,1753.5,upi,TXN901174353E52,True,completed
+ORD-20260822-0117,2026-08-22T23:59:15,dine_in,Butter Naan x1|Chilli Paneer x2|Chicken Biryani x2|Masala Papad x1,1440.0,90.53,1416.94,upi,,True,completed
+ORD-20260822-0524,2026-08-22T23:59:46,takeaway,Masala Papad x3|Paneer Butter Masala x2|Chicken Biryani x1|Hakka Noodles x3,1900.0,0.0,1995.0,cash,,True,completed
+ORD-20260822-0332,2026-08-22T23:59:57,delivery,Paneer Tikka x3|Masala Chai x2|Dal Makhani x1,1360.0,0.0,1428.0,cash,,True,completed

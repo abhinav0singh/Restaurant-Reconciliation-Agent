@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How one night reconciles — settlement reconciliation for restaurants</title>
+<meta name="description" content="Seven orders, five settlements, and the arithmetic that decides which is which. Every rule, every formula, and the one place a model actually decides something." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;650;700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --ground:#e4e7e1; --card:#fbfbf9; --ink:#15181a; --muted:#666d69;
+  --rule:#c7ccc5; --rule-soft:#d9ddd6;
+  --settled:#1f6f4a; --risk:#a8481b; --late:#7a6a1e; --review:#3e5c8a; --cash:#8d9389;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,monospace;
+  --sans:"Instrument Sans",system-ui,-apple-system,sans-serif;
+  --display:"Archivo",var(--sans);
+  --pad:clamp(1rem,4vw,2.75rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:940px;margin:0 auto;padding:var(--pad)}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.1rem,6vw,3.9rem);line-height:1;letter-spacing:-.038em;margin:.6rem 0 0;text-wrap:balance}
+h1 .quiet{color:var(--muted);font-weight:500}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(1.3rem,3.2vw,1.75rem);letter-spacing:-.025em;margin:0 0 .3rem}
+h3{font-family:var(--display);font-weight:650;font-size:1rem;letter-spacing:-.01em;margin:0}
+p{margin:.7rem 0}
+.lede{font-size:1.05rem;max-width:60ch;color:#2d3234}
+.note{font-size:.82rem;color:var(--muted);line-height:1.55}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums}
+strong{font-weight:600}
+
+section{padding:2.6rem 0;border-top:1px solid var(--rule)}
+section:first-of-type{border-top:0}
+.sec-head{display:flex;gap:.8rem;align-items:baseline;margin-bottom:1rem}
+.sec-head .mark{font-family:var(--mono);font-size:.72rem;color:var(--muted);letter-spacing:.1em;white-space:nowrap;padding-top:.2rem}
+
+/* ---------- ledger table ---------- */
+.ledger{width:100%;border-collapse:collapse;font-size:.83rem;margin-top:1rem}
+.ledger th{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;font-weight:400;padding:.45rem .6rem;border-bottom:1px solid var(--rule)}
+.ledger td{padding:.5rem .6rem;border-bottom:1px dotted var(--rule)}
+.ledger td.n{font-family:var(--mono);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.ledger td.id{font-family:var(--mono);font-size:.75rem;color:var(--muted);white-space:nowrap}
+.ledger tbody tr{cursor:pointer;transition:background 140ms}
+.ledger tbody tr:hover{background:#eef0ec}
+.ledger tbody tr.lit{background:#e2e9e4;box-shadow:inset 3px 0 0 var(--settled)}
+.tag{font-family:var(--mono);font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;padding:.12rem .4rem;border-radius:2px;color:var(--card);white-space:nowrap}
+
+/* ---------- the sieve ---------- */
+.tier{display:grid;grid-template-columns:auto 1fr;gap:0 1.3rem;position:relative}
+.spine{display:flex;flex-direction:column;align-items:center;gap:.35rem}
+.spine .badge{font-family:var(--mono);font-size:.7rem;width:2.1rem;height:2.1rem;display:grid;place-items:center;border:1px solid var(--ink);border-radius:50%;background:var(--card);flex:none}
+.spine .line{width:1px;flex:1;background:var(--rule);min-height:1.2rem}
+.tier.ai .spine .badge{border-color:var(--review);color:var(--review);border-width:2px}
+.tier-body{padding-bottom:1.6rem;min-width:0}
+.remain{font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-top:.15rem}
+
+.formula{background:var(--card);border:1px solid var(--rule);border-left:3px solid var(--ink);border-radius:2px;padding:.85rem 1rem;margin:.9rem 0;font-family:var(--mono);font-size:.78rem;line-height:1.85;overflow-x:auto;white-space:pre}
+.tier.ai .formula{border-left-color:var(--review)}
+.formula .c{color:var(--muted)}
+.formula .ok{color:var(--settled);font-weight:500}
+.formula .bad{color:var(--risk);font-weight:500}
+.formula .hl{color:var(--review);font-weight:500}
+
+.verdict{display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;border:1px solid var(--rule);background:var(--card);border-radius:2px;padding:.4rem .7rem;margin-top:.2rem}
+.verdict .dot{width:8px;height:8px;border-radius:50%;flex:none}
+
+/* ---------- ai split ---------- */
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;margin-top:1.2rem}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:1rem}
+.box.hl{border-color:var(--review);border-width:1px;box-shadow:inset 0 0 0 1px var(--review)}
+.box h3{margin-bottom:.5rem}
+.box ul{margin:.4rem 0 0;padding-left:1.05rem;font-size:.83rem;color:#2d3234}
+.box li{margin:.3rem 0}
+.box .kicker{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:.45rem}
+
+/* ---------- balance ---------- */
+.balance{background:var(--card);border:1px solid var(--ink);border-radius:3px;padding:1.1rem 1.2rem;margin-top:1.1rem;font-family:var(--mono);font-size:.85rem}
+.balance .ln{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;font-variant-numeric:tabular-nums}
+.balance .ln.sub{color:var(--muted);font-size:.78rem}
+.balance .ln.total{border-top:1px solid var(--ink);margin-top:.4rem;padding-top:.6rem;font-weight:500}
+.balance .ln .v{white-space:nowrap}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:1.1rem}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:.85rem}
+.stat .big{font-family:var(--display);font-weight:700;font-size:1.6rem;letter-spacing:-.03em;font-variant-numeric:tabular-nums;display:block}
+.stat .lbl{font-size:.74rem;color:var(--muted);margin-top:.15rem;display:block}
+
+.cta{display:inline-block;background:var(--ink);color:var(--card);text-decoration:none;font-weight:600;font-size:.9rem;padding:.65rem 1.3rem;border-radius:3px;margin-top:1rem}
+.cta.ghost{background:transparent;color:var(--ink);border:1px solid var(--rule);margin-left:.5rem}
+
+footer{border-top:1px solid var(--rule);padding:1.4rem 0 2.5rem;font-family:var(--mono);font-size:.7rem;color:var(--muted);line-height:1.8}
+
+@media (max-width:620px){
+  .tier{grid-template-columns:auto 1fr;gap:0 .9rem}
+  .formula{font-size:.7rem}
+  .ledger .hide-s{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header style="padding:1.5rem 0 0">
+  <div class="eyebrow">Settlement reconciliation · how it works</div>
+  <h1>Seven orders.<br />Five settlements.<br /><span class="quiet">Which is which?</span></h1>
+  <p class="lede" style="margin-top:1.2rem">
+    A restaurant's billing software knows what was ordered. The bank knows what arrived.
+    Nothing connects the two, because a UPI payment lands with no order number on it,
+    a card payment arrives smaller than the bill, and money from Tuesday shows up on
+    Wednesday. Below is one small evening, worked all the way through — every rule,
+    every formula, and the single place where a model actually decides something.
+  </p>
+  <a class="cta" href="#night">Start with the night</a>
+  <a class="cta ghost" href="#ai">Skip to where AI comes in</a>
+</header>
+
+<!-- ============================================================ -->
+<section id="night">
+  <div class="sec-head"><span class="mark">THE INPUT</span><div>
+    <h2>One evening, two files</h2>
+    <p class="note" style="margin-top:.2rem">Tap any row to jump to the step that resolves it.</p>
+  </div></div>
+
+  <table class="ledger">
+    <thead><tr><th>Order</th><th>Time</th><th class="hide-s">Mode</th><th>Reference</th><th style="text-align:right">Billed</th></tr></thead>
+    <tbody>
+      <tr data-go="t1"><td class="id">ORD-1</td><td class="id">19:05</td><td class="hide-s">card</td><td class="id">TXN7D66…</td><td class="n">₹1,176.00</td></tr>
+      <tr data-go="t4"><td class="id">ORD-2</td><td class="id">19:40</td><td class="hide-s">upi</td><td class="id">—</td><td class="n">₹892.50</td></tr>
+      <tr data-go="t4"><td class="id">ORD-3</td><td class="id">20:15</td><td class="hide-s">upi</td><td class="id">—</td><td class="n">₹892.50</td></tr>
+      <tr data-go="t3"><td class="id">ORD-4</td><td class="id">20:50</td><td class="hide-s">aggregator</td><td class="id">—</td><td class="n">₹1,764.00</td></tr>
+      <tr data-go="t0"><td class="id">ORD-5</td><td class="id">21:10</td><td class="hide-s">cash</td><td class="id">—</td><td class="n">₹430.00</td></tr>
+      <tr data-go="t2"><td class="id">ORD-6</td><td class="id">21:30</td><td class="hide-s">upi</td><td class="id">—</td><td class="n">₹645.00</td></tr>
+      <tr data-go="t5"><td class="id">ORD-7</td><td class="id">22:10</td><td class="hide-s">upi</td><td class="id">—</td><td class="n">₹520.00</td></tr>
+    </tbody>
+  </table>
+
+  <table class="ledger" style="margin-top:1.6rem">
+    <thead><tr><th>Settlement</th><th>Arrived</th><th class="hide-s">Mode</th><th>Reference</th><th style="text-align:right">Credited</th></tr></thead>
+    <tbody>
+      <tr data-go="t1"><td class="id">STL-A</td><td class="id">next day 15:02</td><td class="hide-s">card</td><td class="id">TXN7D66…</td><td class="n">₹1,151.28</td></tr>
+      <tr data-go="t4"><td class="id">STL-B</td><td class="id">next day 15:27</td><td class="hide-s">upi</td><td class="id">—</td><td class="n">₹892.50</td></tr>
+      <tr data-go="t4"><td class="id">STL-C</td><td class="id">next day 15:33</td><td class="hide-s">upi</td><td class="id">—</td><td class="n">₹892.50</td></tr>
+      <tr data-go="t3"><td class="id">STL-D</td><td class="id">next day 15:41</td><td class="hide-s">aggregator</td><td class="id">—</td><td class="n">₹1,341.04</td></tr>
+      <tr data-go="t2"><td class="id">STL-E</td><td class="id">next day 15:49</td><td class="hide-s">upi</td><td class="id">—</td><td class="n">₹645.00</td></tr>
+    </tbody>
+  </table>
+
+  <p class="note" style="margin-top:1rem;max-width:62ch">
+    Seven orders billing ₹6,320.00. Five credits totalling ₹4,922.32. The difference is
+    not one number — it is four different stories, and telling them apart is the whole job.
+  </p>
+</section>
+
+<!-- ============================================================ -->
+<section id="sieve">
+  <div class="sec-head"><span class="mark">THE METHOD</span><div>
+    <h2>A sieve, not a search</h2>
+    <p class="note" style="margin-top:.2rem">
+      Each step only sees what the step above could not decide. Cheap and certain first,
+      expensive and uncertain last.
+    </p>
+  </div></div>
+
+  <!-- Tier 0 -->
+  <div class="tier" id="t0">
+    <div class="spine"><span class="badge">00</span><span class="line"></span></div>
+    <div class="tier-body">
+      <h3>Take out what was never coming</h3>
+      <div class="remain">7 orders in</div>
+      <p style="font-size:.9rem">
+        Cash never touches a gateway. If you count a cash order as "missing money", you have
+        invented a problem. This is the most common way a reconciliation report becomes
+        dishonest, and it is fixed by a single line of logic.
+      </p>
+      <div class="formula"><span class="c"># an order can only settle if it went through a gateway</span>
+eligible  =  mode ≠ cash  <span class="c">and</span>  status = completed  <span class="c">and</span>  marked_paid
+
+ORD-5  ₹430.00  cash   →  <span class="hl">excluded, not missing</span></div>
+      <div class="verdict"><span class="dot" style="background:var(--cash)"></span>
+        <span><strong>6 orders</strong> can actually settle · ₹5,890.00</span></div>
+    </div>
+  </div>
+
+  <!-- Tier 1 -->
+  <div class="tier" id="t1">
+    <div class="spine"><span class="badge">01</span><span class="line"></span></div>
+    <div class="tier-body">
+      <h3>Match on the reference, then check the fee</h3>
+      <div class="remain">6 remaining</div>
+      <p style="font-size:.9rem">
+        When both sides carry the same transaction reference, the match is certain. But
+        matching is not the end of it: ₹1,176.00 was billed and ₹1,151.28 arrived. Is the
+        ₹24.72 a normal card fee, or was the customer under-charged?
+      </p>
+      <div class="formula"><span class="c"># the gap includes 18% GST charged on the fee itself</span>
+fee + GST   =  1176.00 − 1151.28  =  24.72
+fee         =  24.72 ÷ 1.18       =  20.95
+fee rate    =  20.95 ÷ 1176.00    =  <span class="ok">1.78%</span>
+
+card normally charges 1.40% – 2.40%   →  <span class="ok">1.78% is normal</span></div>
+      <div class="verdict"><span class="dot" style="background:var(--settled)"></span>
+        <span><strong>ORD-1 → STL-A.</strong> Clean. The ₹24.72 is a fee, not a loss.</span></div>
+    </div>
+  </div>
+
+  <!-- Tier 2 -->
+  <div class="tier" id="t2">
+    <div class="spine"><span class="badge">02</span><span class="line"></span></div>
+    <div class="tier-body">
+      <h3>Match on the amount, if only one thing fits</h3>
+      <div class="remain">5 remaining</div>
+      <p style="font-size:.9rem">
+        UPI carries no fee for the merchant, so the amount arrives whole. ₹645.00 billed,
+        ₹645.00 credited. The rule fires only when exactly one candidate fits — one is
+        an answer, two is a coin toss.
+      </p>
+      <div class="formula">candidates  =  same mode  <span class="c">and</span>  |credited − billed| ≤ ₹1  <span class="c">and</span>  arrived within 2 days
+
+ORD-6  ₹645.00  →  { STL-E }        <span class="c">exactly one</span>  →  <span class="ok">matched</span>
+ORD-2  ₹892.50  →  { STL-B, STL-C } <span class="c">two</span>          →  <span class="bad">cannot decide, pass down</span></div>
+      <div class="verdict"><span class="dot" style="background:var(--settled)"></span>
+        <span><strong>ORD-6 → STL-E.</strong> Clean.</span></div>
+    </div>
+  </div>
+
+  <!-- Tier 3 -->
+  <div class="tier" id="t3">
+    <div class="spine"><span class="badge">03</span><span class="line"></span></div>
+    <div class="tier-body">
+      <h3>Work backwards from the fee</h3>
+      <div class="remain">4 remaining</div>
+      <p style="font-size:.9rem">
+        A bank statement line often shows only the net credit — no bill amount, no fee
+        breakdown. ORD-4 billed ₹1,764.00; ₹1,341.04 arrived. Delivery aggregators take
+        16–25%, so instead of asking "do these match", ask what range <em>could</em> arrive
+        if the fee were normal.
+      </p>
+      <div class="formula"><span class="c"># most that could arrive: smallest fee</span>
+1764.00 × (1 − 0.16 × 1.18)         =  ₹1,430.96
+<span class="c"># least that could arrive: largest fee, widened 1.6× so overcharges are still caught</span>
+1764.00 × (1 − 0.25 × 1.60 × 1.18)  =  ₹931.39
+
+₹1,341.04  falls inside  [931.39 … 1430.96]   →  <span class="ok">matched</span>
+
+<span class="c"># now check whether the fee was actually fair</span>
+implied fee  =  (1764.00 − 1341.04) ÷ 1.18 ÷ 1764.00  =  <span class="ok">20.32%</span>
+                                                          <span class="c">inside 16–25%</span></div>
+      <div class="verdict"><span class="dot" style="background:var(--settled)"></span>
+        <span><strong>ORD-4 → STL-D.</strong> ₹422.96 went to commission, and it was the right commission.</span></div>
+    </div>
+  </div>
+
+  <!-- Tier 4 -->
+  <div class="tier ai" id="t4">
+    <div class="spine"><span class="badge">04</span><span class="line"></span></div>
+    <div class="tier-body">
+      <h3>Two payments, identical in every way</h3>
+      <div class="remain">3 remaining · this is the hard one</div>
+      <p style="font-size:.9rem">
+        ORD-2 and ORD-3 both billed ₹892.50. STL-B and STL-C both credited ₹892.50. Same
+        mode, same day, no references. Amount cannot separate them. Nothing can — except
+        one thing the batch itself gives away.
+      </p>
+      <p style="font-size:.9rem">
+        <strong>Gateways settle roughly in the order payments were taken.</strong> A dinner
+        payment lands later in tomorrow's batch than a lunch payment. Roughly, never exactly.
+        So we measure it: take the matches we are already <em>certain</em> about — the
+        reference-matched ones — and fit the relationship between time of day and position
+        in the batch.
+      </p>
+      <div class="formula"><span class="c"># fitted on this batch's certain matches; service runs 11:00–23:00, batch spans 120 min</span>
+position(t)  =  (t − 11:00) ÷ 720 min × 120 min      residual spread σ ≈ 3.5 min
+
+ORD-2  19:40  →  expected at 14:00 + 86.7 min  =  <span class="hl">15:26.7</span>
+ORD-3  20:15  →  expected at 14:00 + 92.5 min  =  <span class="hl">15:32.5</span>
+
+<span class="c"># how many σ away is each candidate?</span>
+              STL-B (15:27)      STL-C (15:33)
+ORD-2         z = <span class="ok">0.10</span>           z = 1.81
+ORD-3         z = 1.57           z = <span class="ok">0.14</span></div>
+      <p style="font-size:.9rem">
+        The collision dissolves. Not because the amounts differed — they never did — but
+        because the batch remembers the order it was paid in.
+      </p>
+      <div class="verdict"><span class="dot" style="background:var(--review)"></span>
+        <span><strong>ORD-2 → STL-B, ORD-3 → STL-C.</strong> Confidence 0.96.</span></div>
+
+      <div class="formula" style="margin-top:1.1rem"><span class="c"># and when the evidence is NOT enough — two orders 8 minutes apart instead of 35</span>
+expected positions differ by only 1.3 min, against a spread of 3.5 min
+
+decision margin  =  0.031   <span class="c">floor is 0.080</span>   →  <span class="bad">abstain</span>
+
+                              →  sent to a person, marked AMBIGUOUS_UNRESOLVED</div>
+      <p class="note" style="max-width:62ch">
+        Refusing is a correct answer here. A flagged unknown costs the owner a minute of
+        attention; a confident wrong guess costs them the belief that the report is true.
+      </p>
+    </div>
+  </div>
+
+  <!-- Tier 5 -->
+  <div class="tier" id="t5">
+    <div class="spine"><span class="badge">05</span></div>
+    <div class="tier-body">
+      <h3>Name whatever is left</h3>
+      <div class="remain">1 remaining</div>
+      <p style="font-size:.9rem">
+        ORD-7 says ₹520.00 was collected. No settlement carries that amount today, or in the
+        following week, or at any partial value. The money was never captured — and from
+        inside the billing screen, that looks identical to a payment that worked.
+      </p>
+      <div class="formula">ORD-7  ₹520.00  upi  marked_paid = true
+
+  no settlement in the 2-day window      →  not simply late
+  none in the 7-day extended window      →  not delayed
+  nothing at 35–70% of the amount        →  not a part payment
+
+  →  <span class="bad">FAILED_BUT_MARKED_PAID   ₹520.00 lost</span></div>
+      <div class="verdict"><span class="dot" style="background:var(--risk)"></span>
+        <span><strong>Check the terminal log for ORD-7.</strong> This is the whole point of the exercise.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section id="ai">
+  <div class="sec-head"><span class="mark">THE HONEST PART</span><div>
+    <h2>Where AI actually helps</h2>
+    <p class="note" style="margin-top:.2rem">
+      A fair question deserves a specific answer, so here is the exact boundary.
+    </p>
+  </div></div>
+
+  <div class="split">
+    <div class="box">
+      <span class="kicker">Arithmetic — no model involved</span>
+      <h3>Steps 00 – 03, and 05</h3>
+      <ul>
+        <li>Reference matching, amount matching, fee reversal</li>
+        <li>Every rupee figure and every fee percentage</li>
+        <li>The line that fits time of day to batch position</li>
+        <li>All nine exception categories and their totals</li>
+        <li>Precision, recall, and the match rate</li>
+      </ul>
+      <p class="note" style="margin-top:.6rem">
+        These are provable. A model would make them slower, costlier and less repeatable.
+      </p>
+    </div>
+
+    <div class="box hl">
+      <span class="kicker">Judgement — the model decides</span>
+      <h3>Step 04 only</h3>
+      <ul>
+        <li>Weighs batch position against fee plausibility when two candidates both fit</li>
+        <li>Decides whether the evidence is strong enough to commit at all</li>
+        <li>Writes the one-line reason that goes in the audit trail</li>
+      </ul>
+      <p class="note" style="margin-top:.6rem">
+        This changes the output. A different choice means a different match, a different
+        exception, a different amount at risk. It is a decision, not a description.
+      </p>
+    </div>
+
+    <div class="box">
+      <span class="kicker">Language — genuinely just summarising</span>
+      <h3>Asking about the night</h3>
+      <ul>
+        <li>Turns the finished report into a plain answer</li>
+        <li>Grounded in the run's own figures, and will not go beyond them</li>
+      </ul>
+      <p class="note" style="margin-top:.6rem">
+        Useful. Not load-bearing. Switch it off and every number stays identical.
+      </p>
+    </div>
+  </div>
+
+  <p class="note" style="margin-top:1.2rem;max-width:64ch">
+    Step 04 also runs without a model, using the same calibration as a plain formula. That
+    version is kept deliberately: it is the baseline the model has to beat, and it means
+    anyone can reproduce every number here with no API key at all.
+  </p>
+</section>
+
+<!-- ============================================================ -->
+<section id="balance">
+  <div class="sec-head"><span class="mark">THE ANSWER</span><div>
+    <h2>The night, balanced</h2>
+    <p class="note" style="margin-top:.2rem">
+      Every rupee lands in exactly one place. Nothing is dropped, nothing is double-counted.
+    </p>
+  </div></div>
+
+  <div class="balance">
+    <div class="ln"><span>Billed across 7 orders</span><span class="v">₹6,320.00</span></div>
+    <div class="ln sub"><span>less cash, which never settles</span><span class="v">− ₹430.00</span></div>
+    <div class="ln"><span>Expected to reach the bank</span><span class="v">₹5,890.00</span></div>
+    <div class="ln sub"><span>less the order that never arrived (ORD-7)</span><span class="v">− ₹520.00</span></div>
+    <div class="ln"><span>Billed on matched orders</span><span class="v">₹5,370.00</span></div>
+    <div class="ln sub"><span>less card fee ₹24.72 and aggregator commission ₹422.96</span><span class="v">− ₹447.68</span></div>
+    <div class="ln total"><span>Actually credited</span><span class="v">₹4,922.32</span></div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><span class="big">83.3%</span><span class="lbl">matched, of 6 eligible orders</span></div>
+    <div class="stat"><span class="big">₹520</span><span class="lbl">lost, and now named</span></div>
+    <div class="stat"><span class="big">₹447.68</span><span class="lbl">fees — expected, not lost</span></div>
+    <div class="stat"><span class="big">₹430</span><span class="lbl">cash — never missing</span></div>
+  </div>
+
+  <p class="note" style="margin-top:1.1rem;max-width:64ch">
+    Before: two totals and a guess. After: four separate stories, each with a number, a
+    reason, and a decision trail behind it. The ₹447.68 is not a problem. The ₹520.00 is.
+    Telling them apart is worth doing every night.
+  </p>
+</section>
+
+<!-- ============================================================ -->
+<section id="proof">
+  <div class="sec-head"><span class="mark">DOES IT HOLD UP</span><div>
+    <h2>Measured, not asserted</h2>
+  </div></div>
+
+  <p style="font-size:.9rem;max-width:62ch">
+    Seven orders is a teaching example. The real test ran on a batch of 640 orders and 449
+    settlements the pipeline had never seen — generated before the code was frozen, opened
+    once, scored once.
+  </p>
+
+  <div class="stats">
+    <div class="stat"><span class="big">97.7%</span><span class="lbl">match rate</span></div>
+    <div class="stat"><span class="big">0.875</span><span class="lbl">exception precision</span></div>
+    <div class="stat"><span class="big">0.837</span><span class="lbl">exception recall</span></div>
+    <div class="stat"><span class="big">0.833</span><span class="lbl">step 04 accuracy</span></div>
+  </div>
+
+  <p class="note" style="margin-top:1.1rem;max-width:64ch">
+    On the batch it was tuned against, precision was 0.908 and recall 0.929. Both fall on
+    unseen data. That drop is published rather than hidden, because it is the only honest
+    evidence the numbers were not fitted to the test — and three of five targets set in
+    advance were missed, by 0.013 to 0.025. Those stand uncorrected too.
+  </p>
+
+  <a class="cta" href="./reconciliation-demo.html">Open the working demo</a>
+</section>
+
+<footer>
+  Every figure on this page is computed, not illustrative — the worked example is checked
+  against the same code that produces the reports.<br />
+  Built for the Razorpay AI Buildathon · Track 04, AI Finance Controller.
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll("[data-go]").forEach(row => {
+  row.addEventListener("click", () => {
+    const target = document.getElementById(row.dataset.go);
+    if (!target) return;
+    document.querySelectorAll(".ledger tr.lit").forEach(r => r.classList.remove("lit"));
+    document.querySelectorAll(`[data-go="${row.dataset.go}"]`).forEach(r => r.classList.add("lit"));
+    target.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+});
+</script>
+</body>
+</html>

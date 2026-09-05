@@ -1,0 +1,7198 @@
+[
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0129",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0001",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0001",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0129",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0268",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0395",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0002",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0002",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0395",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0014",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0288",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0003",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0003",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0288",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0164",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0004",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0004",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0164",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0471",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0005",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0440",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0440",
+    "true_label": "DUPLICATE_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0005",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0006",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0440",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0383",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0007",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0007",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0383",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0195",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0008",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0008",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0195",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0371",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0009",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0009",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0371",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0600",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0010",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0010",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0600",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0106",
+    "true_label": "VOIDED_BUT_SETTLED",
+    "true_counterpart_id": "STL-20260821-0011",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0011",
+    "true_label": "VOIDED_BUT_SETTLED",
+    "true_counterpart_id": "ORD-20260821-0106",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0560",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0206",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0012",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0012",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0206",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0382",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0013",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0013",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0382",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0542",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0024",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0014",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0014",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0024",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0234",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0567",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0119",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0015",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0015",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0119",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0564",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0095",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0016",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0016",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0095",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0162",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0017",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0017",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0162",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0160",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0225",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0018",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0018",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0225",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0297",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0019",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0019",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0297",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0550",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0370",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0020",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0020",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0370",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0566",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0021",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0021",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0566",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0488",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0022",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0022",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0488",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0005",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0023",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0023",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0005",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0010",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0024",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0024",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0010",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0306",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0025",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0025",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0306",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0048",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0224",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0026",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0026",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0224",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0307",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0027",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0027",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0307",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0409",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0028",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0028",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0409",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0449",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0029",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0029",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0449",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0473",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "STL-20260821-0030",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0030",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "ORD-20260821-0473",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0367",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "STL-20260821-0031",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0031",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "ORD-20260821-0367",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0003",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0032",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0032",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0003",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0476",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0033",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0033",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0476",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0462",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0455",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0240",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0034",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0034",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0240",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0218",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0293",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0035",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0035",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0293",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0257",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0036",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0036",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0257",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0147",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0037",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0037",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0147",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0170",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0038",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0038",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0170",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0021",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0039",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0039",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0021",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0569",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0040",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0040",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0569",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0417",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0041",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0041",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0417",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0411",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0042",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0042",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0411",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0016",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0043",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0043",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0016",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0326",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0336",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0044",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0044",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0336",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0410",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0085",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0002",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0391",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0399",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0045",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0045",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0399",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0486",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0046",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0046",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0486",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0545",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0047",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0047",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0545",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0294",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0450",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0048",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0048",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0450",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0098",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0049",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0049",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0098",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0477",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0050",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0050",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0477",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0469",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0051",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0051",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0469",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0537",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0163",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0439",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "STL-20260821-0052",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0052",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "ORD-20260821-0439",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0584",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0053",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0053",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0584",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0378",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0082",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0054",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0054",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0082",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0017",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0254",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0055",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0055",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0254",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0063",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0056",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0056",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0063",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0456",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0057",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0057",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0456",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0561",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0058",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0058",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0561",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0358",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0059",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0059",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0358",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0431",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0510",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0060",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0060",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0510",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0289",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0061",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0061",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0289",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0033",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0062",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0062",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0033",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0109",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0063",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0063",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0109",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0271",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0064",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0064",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0271",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0112",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0065",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0065",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0112",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0593",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0066",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0066",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0593",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0460",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0067",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0067",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0460",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0491",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0068",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0068",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0491",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0069",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0424",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0424",
+    "true_label": "DUPLICATE_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0069",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0070",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0424",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0197",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0071",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0071",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0197",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0353",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0072",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0072",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0353",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0022",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0069",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0463",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0175",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "STL-20260821-0073",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0073",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "ORD-20260821-0175",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0161",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0074",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0074",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0161",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0283",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0075",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0075",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0283",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0495",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0076",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0076",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0495",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0264",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0077",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0077",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "ORD-20260821-0264",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0125",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "STL-20260821-0078",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0078",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "ORD-20260821-0125",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0267",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0079",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0079",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0267",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0255",
+    "true_label": "VOID_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0050",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0121",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0086",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0080",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0080",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0086",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0337",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0081",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0081",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0337",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0238",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0303",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0082",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0082",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0303",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0443",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0083",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0083",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0443",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0023",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0084",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0084",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0023",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0279",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0085",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0085",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0279",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0543",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0589",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0086",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0086",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0589",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0220",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0446",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0231",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0087",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0087",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0231",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0055",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0088",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0088",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0055",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0273",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0256",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0531",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0348",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0089",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0089",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0348",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0481",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0090",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0090",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0481",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0122",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0091",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0091",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0122",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0305",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0092",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0092",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0305",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0100",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0344",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0093",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0093",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0344",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0492",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0198",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0094",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0094",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0198",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0302",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0484",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0095",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0095",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0484",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0152",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0586",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0096",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0096",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0586",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0275",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0097",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0097",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0275",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0191",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0214",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0098",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0098",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0214",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0282",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0539",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0099",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0099",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0539",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0070",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0100",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0100",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0070",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0514",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0401",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "STL-20260821-0101",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0101",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "ORD-20260821-0401",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0115",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0102",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0102",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0115",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0265",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0103",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0103",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0265",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0345",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0104",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0104",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0345",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0436",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0105",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0105",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0436",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0574",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0106",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0106",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0574",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0414",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0209",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0107",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0107",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0209",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0312",
+    "true_label": "VOID_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0243",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0437",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0108",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0108",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0437",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0223",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0464",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0277",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0126",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0400",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0189",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0109",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0109",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0189",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0356",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0110",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0110",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0356",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0215",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0101",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0111",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0111",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0101",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0217",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0112",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0112",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0217",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0263",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0480",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0113",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0113",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0480",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0081",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0114",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0114",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0081",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0517",
+    "true_label": "VOID_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0173",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0212",
+    "true_label": "VOIDED_BUT_SETTLED",
+    "true_counterpart_id": "STL-20260821-0115",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0115",
+    "true_label": "VOIDED_BUT_SETTLED",
+    "true_counterpart_id": "ORD-20260821-0212",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0040",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0116",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0116",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0040",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0429",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0202",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0117",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0117",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0202",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0089",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0118",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0118",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0089",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0597",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0585",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0119",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0119",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0585",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0441",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0120",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0120",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0441",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0151",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0121",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0121",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0151",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0547",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0122",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0122",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0547",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0435",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0497",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0598",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0123",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0123",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0598",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0365",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0124",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0124",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0365",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0557",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0125",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0125",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0557",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0156",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0126",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0126",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0156",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0360",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0102",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0318",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0127",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0127",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0318",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0071",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0128",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0128",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0071",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0111",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0316",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0129",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0129",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0316",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0582",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0130",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0130",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0582",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0355",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0131",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0131",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0355",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0258",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0132",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0132",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0258",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0434",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0133",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0133",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0434",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0207",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0134",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0134",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0207",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0187",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0135",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0135",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0187",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0416",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0136",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0136",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0416",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0538",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0137",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0137",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0538",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0583",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0138",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0138",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0583",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0387",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0292",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0139",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0139",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0292",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0490",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0140",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0140",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0490",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0321",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0141",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0141",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0321",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0251",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0142",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0142",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0251",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0390",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0143",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0143",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0390",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0142",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0241",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0144",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0144",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0241",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0031",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0145",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0145",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0031",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0369",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0146",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0146",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0369",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0262",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0147",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0147",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0262",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0107",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0080",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0073",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0148",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0148",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0073",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0527",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0149",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0149",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0527",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0343",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0150",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0150",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0343",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0546",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0190",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0151",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0151",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0190",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0507",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0152",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0152",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0507",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0472",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0375",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0183",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0153",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0153",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0183",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0291",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0154",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0154",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0291",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0474",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0117",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0155",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0155",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "ORD-20260821-0117",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0097",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0156",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0156",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0097",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0246",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0549",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0201",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0157",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0157",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0201",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0169",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0296",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0158",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0158",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0296",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0186",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0159",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0159",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0186",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0166",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0160",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0160",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0166",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0506",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0161",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0161",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0506",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0127",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0162",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0162",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0127",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0226",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0163",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0163",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0226",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0311",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0164",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0164",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0311",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0210",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0315",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0526",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "STL-20260821-0165",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0165",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "ORD-20260821-0526",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0044",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0166",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0166",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0044",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0359",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0104",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0432",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0284",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0167",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0167",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0284",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0295",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0168",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0168",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0295",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0544",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0169",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0169",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0544",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0159",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0170",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0170",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0159",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0332",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0171",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0171",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0332",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0563",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0172",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0172",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0563",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0594",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0173",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0173",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0594",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0448",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0174",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0174",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0448",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0314",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0175",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0175",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0314",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0534",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0176",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0176",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0534",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0384",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0177",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0177",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0384",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0331",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0467",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0178",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0178",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0467",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0157",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0412",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0573",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0179",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0179",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0573",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0171",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0180",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0180",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0171",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0349",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0181",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0181",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0349",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0249",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0067",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0182",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0182",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0067",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0500",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0183",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0183",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0500",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0174",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0245",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0184",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0184",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0245",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0272",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0185",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0185",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "ORD-20260821-0272",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0065",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0186",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0186",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0065",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0347",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0187",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0187",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0347",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0385",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0188",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0188",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0385",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0094",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0189",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0189",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0094",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0403",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0190",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0190",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0403",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0061",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0250",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0191",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0191",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0250",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0192",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0339",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0339",
+    "true_label": "DUPLICATE_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0192",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0193",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0339",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0489",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0194",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0194",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0489",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0135",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0195",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0195",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0135",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0242",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0196",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0196",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0242",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0508",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0188",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0197",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0197",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0188",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0216",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0198",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0198",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0216",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0433",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0199",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0199",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0433",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0269",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0200",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0200",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0269",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0280",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0201",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0201",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0280",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0146",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0329",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0202",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0133",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0133",
+    "true_label": "DUPLICATE_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0202",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0203",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0133",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0200",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0459",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0204",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0204",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0459",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0333",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0205",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0205",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0333",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0482",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0206",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0206",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0482",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0522",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0207",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0207",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0522",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0079",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0208",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0208",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0079",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0192",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0209",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0209",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0192",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0588",
+    "true_label": "VOID_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0230",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0148",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0210",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0210",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0148",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0124",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0211",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0211",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0124",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0470",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0212",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0212",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0470",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0532",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0213",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0213",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0532",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0091",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0214",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0214",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0091",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0185",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0215",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0215",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0185",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0199",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0026",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0216",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0216",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0026",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0196",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0217",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0217",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0196",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0074",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0218",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0218",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0074",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0056",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0219",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0219",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0056",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0402",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0374",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0499",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0397",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0220",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0220",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0397",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0139",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0221",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0221",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0139",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0194",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0222",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0222",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0194",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0270",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0223",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0223",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0270",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0578",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0290",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0494",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0224",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0224",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0494",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0259",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0225",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0225",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0259",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0029",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0555",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0226",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0226",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0555",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0504",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0227",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0227",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0504",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0392",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0228",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0228",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0392",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0373",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0229",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0229",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0373",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0054",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0230",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0230",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0054",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0372",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0042",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0231",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0231",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0042",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0172",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0038",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0232",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0232",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0038",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0322",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0233",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0233",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0322",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0099",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0234",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0234",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0099",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0015",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0235",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0235",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0015",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0520",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0154",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0236",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0236",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0154",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0052",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0237",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0237",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0052",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0143",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0238",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0238",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0143",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0523",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0516",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0239",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0239",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0516",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0394",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0240",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0240",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0394",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0591",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0444",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0241",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0241",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0444",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0319",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0242",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0242",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0319",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0350",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0327",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0418",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0243",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0243",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0418",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0105",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0078",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0244",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0244",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0078",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0043",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0245",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0245",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0043",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0407",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0246",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0246",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0407",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0330",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0430",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0247",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0247",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "ORD-20260821-0430",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0193",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0248",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0248",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0193",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0381",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0249",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0249",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0381",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0421",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0250",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0250",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0421",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0328",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0251",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0251",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0328",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0475",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0252",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0252",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0475",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0565",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0253",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0253",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0565",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0415",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0254",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0254",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0415",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0468",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0255",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0255",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0468",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0422",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0180",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0540",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0256",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0256",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0540",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0519",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0257",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0257",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0519",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0093",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0258",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0258",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0093",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0354",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0323",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0259",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0259",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0323",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0580",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0260",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0260",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0580",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0590",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0261",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0261",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0590",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0496",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0528",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0262",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0262",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0528",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0208",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0502",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0263",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0263",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0502",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0132",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0235",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0264",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0264",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0235",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0059",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0265",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0265",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0059",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0108",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0064",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0266",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0266",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0064",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0524",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0267",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0267",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0524",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0035",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0268",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0268",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0035",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0452",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0269",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0269",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0452",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0536",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0270",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0270",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0536",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0388",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0271",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0271",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0388",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0103",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0272",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0272",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0103",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0426",
+    "true_label": "VOIDED_BUT_SETTLED",
+    "true_counterpart_id": "STL-20260821-0273",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0273",
+    "true_label": "VOIDED_BUT_SETTLED",
+    "true_counterpart_id": "ORD-20260821-0426",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0479",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0007",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0274",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0274",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0007",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0363",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0113",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0275",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0275",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0113",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0453",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0276",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0276",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0453",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0046",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0277",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0277",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0046",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0487",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0237",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0278",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0278",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0237",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0512",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0279",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0279",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0512",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0034",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0280",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0280",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0034",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0145",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0281",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0281",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0145",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0140",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0396",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0362",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0282",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0282",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0362",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0221",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0283",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0283",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0221",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0009",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0284",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0284",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0009",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0576",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0285",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0285",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0576",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0525",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0530",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0286",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0286",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0530",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0442",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0342",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0233",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0556",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0287",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0287",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0556",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0084",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0288",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0288",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0084",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0376",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0289",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0289",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0376",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0503",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0290",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0290",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0503",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0244",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0291",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0291",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0244",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0299",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0292",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0292",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0299",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0019",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0301",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0293",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0293",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0301",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0076",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0294",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0294",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0076",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0423",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0236",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0295",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0295",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0236",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0012",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0296",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0296",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0012",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0020",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0297",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0297",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0020",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0096",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0428",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "STL-20260821-0298",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0298",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "ORD-20260821-0428",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0553",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0299",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0299",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0553",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0368",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0300",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0300",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0368",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0308",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0301",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0301",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0308",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0239",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0302",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0302",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0239",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0030",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0303",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0303",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0030",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0575",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0304",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0304",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0575",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0062",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0305",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0305",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0062",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0309",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0306",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0306",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0309",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0144",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0307",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0307",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0144",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0413",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0308",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0308",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0413",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0352",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0309",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0309",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0352",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0168",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0310",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0310",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0168",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0114",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0311",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0311",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0114",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0182",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0335",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0312",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0312",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0335",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0177",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0313",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0313",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0177",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0260",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0314",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0314",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0260",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0222",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0025",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0533",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0315",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0315",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0533",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0184",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0398",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0377",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0316",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0316",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0377",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0498",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0179",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0317",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0317",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0179",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0346",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0318",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0318",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0346",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0158",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0438",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0319",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0319",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0438",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0465",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0320",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0320",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0465",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0150",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0321",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0321",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0150",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0227",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0322",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0322",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0227",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0562",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0323",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0323",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0562",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0165",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0324",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0324",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0165",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0389",
+    "true_label": "VOID_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0572",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0232",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0325",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0325",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0232",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0505",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0326",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0326",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0505",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0581",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0327",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0327",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0581",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0285",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0351",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0039",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0120",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0328",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0328",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0120",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0419",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0329",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0329",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0419",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0155",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0330",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0330",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0155",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0466",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0331",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0331",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0466",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0001",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0570",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0332",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0332",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0570",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0548",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0333",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0333",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0548",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0334",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0072",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0072",
+    "true_label": "DUPLICATE_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0334",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0335",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0072",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0066",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0248",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0336",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0336",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0248",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0408",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0032",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0337",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0337",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0032",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0075",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0118",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0338",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0338",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0118",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0501",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0339",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0339",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0501",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0361",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0313",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0340",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0340",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0313",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0090",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0116",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0341",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0341",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0116",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0559",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0342",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0342",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0559",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0110",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0304",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0343",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0343",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0304",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0325",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0344",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0344",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0325",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0123",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0087",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0509",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0041",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0345",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0345",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0041",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0128",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0595",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0346",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0346",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0595",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0364",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0006",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0551",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0347",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0347",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0551",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0013",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0348",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0348",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0013",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0511",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "STL-20260821-0349",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0349",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "ORD-20260821-0511",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0451",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0350",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0350",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0451",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0485",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0351",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0351",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0485",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0153",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0178",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0352",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0352",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0178",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0037",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0493",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0353",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0353",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0493",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0205",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0354",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0354",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0205",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0320",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0447",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0181",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0355",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0355",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0181",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0404",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0356",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0356",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0404",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0092",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0261",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0274",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0357",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0357",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0274",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0577",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0077",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0358",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0358",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0077",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0253",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0136",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0300",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0558",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0366",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0529",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "STL-20260821-0359",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0359",
+    "true_label": "PARTIAL_PAYMENT",
+    "true_counterpart_id": "ORD-20260821-0529",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0552",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0360",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0360",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0552",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0083",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0361",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0361",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0083",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0554",
+    "true_label": "VOID_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0266",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0167",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0362",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0362",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0167",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0457",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0058",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0363",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0363",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0058",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0521",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0380",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0364",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0364",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0380",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0461",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0281",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0365",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0365",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0281",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0068",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0366",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0366",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0068",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0008",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0367",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0367",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0008",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0324",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0368",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0368",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0324",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0596",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0369",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0369",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0596",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0420",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0370",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0370",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0420",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0393",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0371",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0371",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0393",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0004",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0372",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0372",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0004",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0045",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0373",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0373",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0045",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0134",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0374",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0374",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0134",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0405",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0375",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0375",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0405",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0149",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0376",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0376",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0149",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0334",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0130",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0454",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0513",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0047",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0427",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0229",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0377",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0377",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0229",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0478",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0378",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0378",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0478",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0518",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0379",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0379",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0518",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0018",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0380",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0380",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0018",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0276",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0381",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0381",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0276",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0317",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0382",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0382",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0317",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0213",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0599",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0587",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0383",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0383",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0587",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0541",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0384",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0384",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0541",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0203",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0340",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0579",
+    "true_label": "FAILED_BUT_MARKED_PAID",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0138",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0385",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0385",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0138",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0338",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0458",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0386",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0386",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0458",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0137",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0387",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0387",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0137",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0219",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0388",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0388",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0219",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0088",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0389",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0389",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0088",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0515",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0390",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0390",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0515",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0011",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0391",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0391",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0011",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0592",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0392",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0392",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0592",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0425",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0287",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0393",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0393",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0287",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0027",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0394",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0394",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0027",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0028",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0395",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0395",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0028",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0141",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0053",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0396",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0396",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0053",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0445",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0397",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0397",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0445",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0278",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0398",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0398",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0278",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0568",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0399",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0399",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0568",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0286",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0400",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0400",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0286",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0401",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0535",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0535",
+    "true_label": "DUPLICATE_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0401",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0402",
+    "true_label": "DUPLICATE_PAIR_MEMBER",
+    "true_counterpart_id": "ORD-20260821-0535",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0204",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0176",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0403",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0403",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0176",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0379",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0357",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0252",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0404",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0404",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0252",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0049",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "STL-20260821-0405",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0405",
+    "true_label": "DELAYED_SETTLEMENT",
+    "true_counterpart_id": "ORD-20260821-0049",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0057",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0051",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0406",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0406",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0051",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0310",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0407",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0407",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0310",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0228",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0036",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0408",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0408",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0036",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0571",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0409",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0409",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0571",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0298",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0410",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0410",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0298",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0341",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "STL-20260821-0411",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0411",
+    "true_label": "FEE_VARIANCE",
+    "true_counterpart_id": "ORD-20260821-0341",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0386",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0406",
+    "true_label": "CASH_NOT_EXPECTED",
+    "true_counterpart_id": null,
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0131",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "STL-20260821-0412",
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0412",
+    "true_label": "AMOUNT_MISMATCH",
+    "true_counterpart_id": "ORD-20260821-0131",
+    "injected": true
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0247",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0413",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0413",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0247",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0483",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0414",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0414",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0483",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0211",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0415",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0415",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0211",
+    "injected": false
+  },
+  {
+    "entity_type": "order",
+    "entity_id": "ORD-20260821-0060",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "STL-20260821-0416",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0416",
+    "true_label": "MATCHED",
+    "true_counterpart_id": "ORD-20260821-0060",
+    "injected": false
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0417",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0418",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0419",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0420",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0421",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0422",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0423",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0424",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0425",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0426",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0427",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  },
+  {
+    "entity_type": "settlement",
+    "entity_id": "STL-20260821-0428",
+    "true_label": "ORPHAN_SETTLEMENT",
+    "true_counterpart_id": null,
+    "injected": true
+  }
+]

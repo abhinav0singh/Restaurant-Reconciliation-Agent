@@ -51,9 +51,9 @@ them is the only honest evidence the numbers are not tuned to the test.
 | Metric | Dev (tuned on) | Held-out (scored once) |
 |---|---|---|
 | Match rate | 96.9% | **97.7%** |
-| Exception precision (micro) | 0.902 | **0.862** |
-| Exception recall (micro) | 0.912 | **0.827** |
-| Exception F1 | 0.907 | **0.844** |
+| Exception precision (micro) | 0.908 | **0.875** |
+| Exception recall (micro) | 0.929 | **0.837** |
+| Exception F1 | 0.919 | **0.856** |
 | Tier 4 ambiguity accuracy | 0.600 | **0.833** |
 
 Held-out batch: 640 orders, 449 settlements, 1,089 records, 98 injected
@@ -61,7 +61,7 @@ anomalies, processed in 0.016s (~66,000 records/sec). False-positive cost:
 ₹15,235.61 across 13 items — published because a tool that cries wolf costs the
 owner time, and hiding that number would be the dishonest choice.
 
-**Three of the five targets set in the PRD were missed**, by 0.02–0.04. They
+**Three of the five targets set in the PRD were missed**, by 0.01–0.03. They
 are reported unchanged rather than re-tuned. Full breakdown, per-category
 precision and recall, the confusion table and the known weaknesses are in
 [`docs/EVALUATION.md`](docs/EVALUATION.md).

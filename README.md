@@ -5,6 +5,20 @@
 Reconciles a restaurant's billing/KOT order export against what the payment
 gateway actually settled, and names every rupee that did not add up.
 
+**Built by Abhinav Singh · Python · reconciliation workflows · Razorpay settlement logic** · [Portfolio context ↗](https://abhinav-portfolio-drab.vercel.app/#archive)
+
+### The workflow
+
+This is an explanation-first finance controller: normalize the restaurant export, match by the evidence available, account for fees and settlement delays, and label each mismatch instead of hiding it inside a red number.
+
+```mermaid
+flowchart LR
+  K[KOT / billing export] --> N[Normalize]
+  P[Razorpay settlement] --> N
+  N --> M[Match by amount + time + reference]
+  M --> E[Explain matched / fee / delayed / missing]
+```
+
 ---
 
 ## The problem
